@@ -1,0 +1,6106 @@
+canonical_identifier: bkk:krp/KR6r0054/T/v1
+canonical_location: https://kanripo.org/bkk/KR6r0054/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 宋高僧傳
+  identifiers:
+    krp: KR6r0054
+    cbeta: T50n2061
+    cbeta_old_id: T50n2061
+    authorityid: CA0001140
+    json_key: T2061
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T50/T50n2061.xml
+    old_id: T50n2061
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6r0054_000-T.yaml, hash: 'sha256:7070eb200c1063660939c6734da3fb0a6a01d1d88f3974a1c6117952d483299f'}
+  - {seq: 1, filename: KR6r0054_001-T.yaml, hash: 'sha256:219992497131abe9dbf8a4aa6cd18ef47bbb74d1524e34fa85ab5333e0cad8e9'}
+  - {seq: 2, filename: KR6r0054_002-T.yaml, hash: 'sha256:ecf7c252fd9857f022c1cb969d35eb0985a057d481c965fecb441343d1c1ca74'}
+  - {seq: 3, filename: KR6r0054_003-T.yaml, hash: 'sha256:0a09bcbf042ad8f918b4bed0b2a740c4efe56f904e0fc0fa59cbd0b5e102fcfe'}
+  - {seq: 4, filename: KR6r0054_004-T.yaml, hash: 'sha256:82d903d6cfdca060c27888bd4d2d581c03ae3ebd23b7e9433d0a7d0cec8bac2e'}
+  - {seq: 5, filename: KR6r0054_005-T.yaml, hash: 'sha256:5d4612c8ff461d8bcc2410ea07ebfa54c7e0ea96f8a7ae9cce0f85b527a53538'}
+  - {seq: 6, filename: KR6r0054_006-T.yaml, hash: 'sha256:1b844d6e06a7d4d56e7728d37292b03fa3707542c57c3459ae67e6cd98636425'}
+  - {seq: 7, filename: KR6r0054_007-T.yaml, hash: 'sha256:3b16bb882fa1530b5674d830295a1e350c41e1839e8b9e8905b304d6271d24bc'}
+  - {seq: 8, filename: KR6r0054_008-T.yaml, hash: 'sha256:c327b5373dd1280e346a3374f313a0fe91638bf594bc60d49a71d596bc63327c'}
+  - {seq: 9, filename: KR6r0054_009-T.yaml, hash: 'sha256:b5650a79e4249682a31896af0149cb0ad462687b2dfaa2ba222288fd2debc182'}
+  - {seq: 10, filename: KR6r0054_010-T.yaml, hash: 'sha256:d8dfdc47e311185fe3614627cdc3af94f2f34db7391cb5872ae16c2ce2808711'}
+  - {seq: 11, filename: KR6r0054_011-T.yaml, hash: 'sha256:5abccf0f20e4ea5c4fd4dd42b5d2b07b0ee654c73cf8149e12678211a108317e'}
+  - {seq: 12, filename: KR6r0054_012-T.yaml, hash: 'sha256:64aebe58c865bb63102838f7ddd19b41cf535d436c52fde7f19c0656a83fac24'}
+  - {seq: 13, filename: KR6r0054_013-T.yaml, hash: 'sha256:824520b57a2a018b5854c905242b83b5164dcd031572dfbb4ec468e021453e7f'}
+  - {seq: 14, filename: KR6r0054_014-T.yaml, hash: 'sha256:09354e6b2c65b99b147a68b57633326ef05d5828815ad5440ac9e0a0acb0c49e'}
+  - {seq: 15, filename: KR6r0054_015-T.yaml, hash: 'sha256:15cf4c260e2a80352b6351c01cf76580f087aaec49efbfce09d1894eb641135e'}
+  - {seq: 16, filename: KR6r0054_016-T.yaml, hash: 'sha256:3c30c8892ccd5eed55562688d3328a2a1e2ab91d09818546d1046146c9ea4d35'}
+  - {seq: 17, filename: KR6r0054_017-T.yaml, hash: 'sha256:64f54f8383a26d7efdd8fa64139c7b2342a7c88882cc061c8b773058498ae2ed'}
+  - {seq: 18, filename: KR6r0054_018-T.yaml, hash: 'sha256:ad960d7429940e0d80ab0d3dc8adaa27f09356ff779f16e790a00575ce42b915'}
+  - {seq: 19, filename: KR6r0054_019-T.yaml, hash: 'sha256:14b9f19b8556fac8ff22ad2c4d3f6a2d2fa3ebe828eeb36e3982f676384262da'}
+  - {seq: 20, filename: KR6r0054_020-T.yaml, hash: 'sha256:fa1073caa8ab3378e106f146d9c3182e0d49848c6e7bbcb58360e614c9cf81c8'}
+  - {seq: 21, filename: KR6r0054_021-T.yaml, hash: 'sha256:0d0ac3175c78be84fc4bba7a97937dfdcd421dbc1a5cf404cfdebda25a320837'}
+  - {seq: 22, filename: KR6r0054_022-T.yaml, hash: 'sha256:d7f0af194289987f1d873fef54f4d0434ef3f3e837dbda0e54d0e764633589bc'}
+  - {seq: 23, filename: KR6r0054_023-T.yaml, hash: 'sha256:3d3386d96f42150b125e8b5e1b6b5ec1c59a2cea89bb7898d62c879fad7fa68f'}
+  - {seq: 24, filename: KR6r0054_024-T.yaml, hash: 'sha256:e549194967dc9d371ee5185d0200a92541ea396b8dd022264d93bf736a0aad6b'}
+  - {seq: 25, filename: KR6r0054_025-T.yaml, hash: 'sha256:8141d2941327524cd7ecf38ce4d557a86564728b2738d24c64760a98f19334d3'}
+  - {seq: 26, filename: KR6r0054_026-T.yaml, hash: 'sha256:d807421c6d58bd5c75cd136bc568a77bccc27a2d8351d44ec75abfa8ae5b6bf3'}
+  - {seq: 27, filename: KR6r0054_027-T.yaml, hash: 'sha256:b480624148156487bdb4f5c10b87c893bbc07e895ead3700a1bec73fba794e73'}
+  - {seq: 28, filename: KR6r0054_028-T.yaml, hash: 'sha256:62e946581d2bbe7b2dcb4451519fe174371639d7f55167c4c0d86ffb3550fb8d'}
+  - {seq: 29, filename: KR6r0054_029-T.yaml, hash: 'sha256:82f1560d42e98133a2ee5d2062f845a4d12a1db552f98eb2f47b223b2e286b6b'}
+  - {seq: 30, filename: KR6r0054_030-T.yaml, hash: 'sha256:b64ac48ab8868b72fd9d9f05195e38c31643b77b1bde151dd0c6cc8627b1f819'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6r0054_000-T.markers.yaml, hash: 'sha256:8283335d58730a2eb23ed2f452f58f018c550027f121df63e24f664d39efd59b'}
+  - {seq: 1, role: markers, filename: assets/KR6r0054_001-T.markers.yaml, hash: 'sha256:3a49def102774b0fee4cb195e69940d0a5e86607f2640a2ebe2556bc5482f22d'}
+  - {seq: 2, role: markers, filename: assets/KR6r0054_002-T.markers.yaml, hash: 'sha256:90bc130c1c1819c4061b84ae2fc73cb4a4da5ecfcd61536262a1bfe9fd20b167'}
+  - {seq: 3, role: markers, filename: assets/KR6r0054_003-T.markers.yaml, hash: 'sha256:0c82b5dd1a2f252dff32f679f2c6d153f02a839b418b5ffdba033e57adb98f1a'}
+  - {seq: 4, role: markers, filename: assets/KR6r0054_004-T.markers.yaml, hash: 'sha256:f0237107001a31fa8ed73c4f65ff36420f310162215d77386694ed2bb9e214e1'}
+  - {seq: 5, role: markers, filename: assets/KR6r0054_005-T.markers.yaml, hash: 'sha256:1f0f62bd79a58fe94815f3c07f6db0b91f3b85fe8a1a9d8df1127f7c3be17868'}
+  - {seq: 6, role: markers, filename: assets/KR6r0054_006-T.markers.yaml, hash: 'sha256:d30cdd560f868beca215225caae1cb0165c002ee64a4c0b718887244428aee89'}
+  - {seq: 7, role: markers, filename: assets/KR6r0054_007-T.markers.yaml, hash: 'sha256:3416db7cd62d94a41a5d0516dd913180546ed8ec535fe6359999996fc8fd337c'}
+  - {seq: 8, role: markers, filename: assets/KR6r0054_008-T.markers.yaml, hash: 'sha256:d6f701baaecda3b1f5375f6f615b72d16dbcb287db89737d7f037fedced4160f'}
+  - {seq: 9, role: markers, filename: assets/KR6r0054_009-T.markers.yaml, hash: 'sha256:0c619099bf904b163d95aa33a7255253d18fededcfe435eb7f594a837bc0e4db'}
+  - {seq: 10, role: markers, filename: assets/KR6r0054_010-T.markers.yaml, hash: 'sha256:64a9d7b303d4d8e7c7c481d19fb96097825dd36ba616b07ba3049c5732c1b2ca'}
+  - {seq: 11, role: markers, filename: assets/KR6r0054_011-T.markers.yaml, hash: 'sha256:fae9c6c13d93f1a60a21ae9ea714db9c32d085ab08c48ba0c8774147af98a572'}
+  - {seq: 12, role: markers, filename: assets/KR6r0054_012-T.markers.yaml, hash: 'sha256:7d79f4e852daa8baf9c19daa79619ba5908cfde7b913c55bcd1d57a3451f5d1d'}
+  - {seq: 13, role: markers, filename: assets/KR6r0054_013-T.markers.yaml, hash: 'sha256:4e5f43c4387e5e18738d232396abb69d347cc89f9565c87874e18dea90aeb24c'}
+  - {seq: 14, role: markers, filename: assets/KR6r0054_014-T.markers.yaml, hash: 'sha256:3a7c56d2f23868c24714b135cf12ae97bcb002b383cbcceead50d548f73867f2'}
+  - {seq: 15, role: markers, filename: assets/KR6r0054_015-T.markers.yaml, hash: 'sha256:c8020afd668356973fefcaea33bfbb7b7cc2e256a37733b9aafb76aef4d41318'}
+  - {seq: 16, role: markers, filename: assets/KR6r0054_016-T.markers.yaml, hash: 'sha256:55a32ccbda85fdf01243abbae80136da961949a5b5b69dd4760f5c8f0b63df29'}
+  - {seq: 17, role: markers, filename: assets/KR6r0054_017-T.markers.yaml, hash: 'sha256:49c1e58c83ea8445ddfa21631d4d92149d37bd02294b99349d3d3fa63d0c056b'}
+  - {seq: 18, role: markers, filename: assets/KR6r0054_018-T.markers.yaml, hash: 'sha256:0a7df0a8c9d2d713921bee276fa78e3fc5acfc69629afb135f9b61981e6dcec6'}
+  - {seq: 19, role: markers, filename: assets/KR6r0054_019-T.markers.yaml, hash: 'sha256:30bb5f2a4f5438819e07784ff32aea1b43e2e52049ce6a5ed821ec89e0fe631e'}
+  - {seq: 20, role: markers, filename: assets/KR6r0054_020-T.markers.yaml, hash: 'sha256:300789e4f8ac803914124ac35f27c4f2ed499ce22d2655f42488be8d6dbc10c4'}
+  - {seq: 21, role: markers, filename: assets/KR6r0054_021-T.markers.yaml, hash: 'sha256:af161a2b53fab6b7753e15e605d8db5300cc4abeecc3d975705ed7e9a6262975'}
+  - {seq: 22, role: markers, filename: assets/KR6r0054_022-T.markers.yaml, hash: 'sha256:2ed1e3e55d2b171b1eb81f99da06e2f629a85970420f60aad30662fb0211067f'}
+  - {seq: 23, role: markers, filename: assets/KR6r0054_023-T.markers.yaml, hash: 'sha256:791cac3d724c3a1b8c386e1845e4fde8981964f7dd92fe52e506b5ccc140e5c2'}
+  - {seq: 24, role: markers, filename: assets/KR6r0054_024-T.markers.yaml, hash: 'sha256:13d1de8f1c90fc81080c13db8ef1315d74bd089438a367250d8010b3f3841663'}
+  - {seq: 25, role: markers, filename: assets/KR6r0054_025-T.markers.yaml, hash: 'sha256:008f67e83628473453d55ef5092fdff54710d71b697f0a1a98a44f695c0fc729'}
+  - {seq: 26, role: markers, filename: assets/KR6r0054_026-T.markers.yaml, hash: 'sha256:3801934557a21fbc08d94bde3155d55fd828b54364e1b01b4548392824bbe267'}
+  - {seq: 27, role: markers, filename: assets/KR6r0054_027-T.markers.yaml, hash: 'sha256:083cd930e7672e14ce3b834e5d8b156ce06ad12d5b9ad4d5f28a1f32824b654e'}
+  - {seq: 28, role: markers, filename: assets/KR6r0054_028-T.markers.yaml, hash: 'sha256:e5d2fa6a5c423c562627517ef8c7de6c2b56b64681fdbb10ca142381a484eb20'}
+  - {seq: 29, role: markers, filename: assets/KR6r0054_029-T.markers.yaml, hash: 'sha256:5b1bec24607f9d81d4cf50a3bc3d71a33b4adbcdc3dd7bd96fd7acd93aa07e4d'}
+  - {seq: 30, role: markers, filename: assets/KR6r0054_030-T.markers.yaml, hash: 'sha256:5c862accf16d3cf1ea864eae7258c7fb438f20c3c2f3ac451560dfc2e4ed1dfc'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR6r0054_T_000-mulu-1
+    span:
+    - front
+    - 0
+    - 0
+  label: 進高僧傳表
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6r0054_T_000-mulu-2
+    span:
+    - front
+    - 535
+    - 535
+  label: 批答
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6r0054_T_000-mulu-3
+    span:
+    - front
+    - 673
+    - 673
+  label: 宋高僧傳序
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0054_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 5392
+  label: 宋高僧傳卷第一
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0054_T_001-mulu-1
+    span:
+    - body
+    - 20
+    - 20
+  label: 1 譯經篇
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0054_T_001-mulu-2
+    span:
+    - body
+    - 20
+    - 20
+  label: 之一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0054_T_001-mulu-3
+    span:
+    - body
+    - 35
+    - 35
+  label: 唐京兆大薦福寺義淨傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0054_T_001-mulu-4
+    span:
+    - body
+    - 1415
+    - 1415
+  label: 唐洛陽廣福寺金剛智傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0054_T_001-mulu-5
+    span:
+    - body
+    - 2624
+    - 2624
+  label: 唐京兆大興善寺不空傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0054_T_002-juan-start
+    span:
+    - body
+    - 0
+    - 7425
+  label: 宋高僧傳卷第二
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0054_T_002-mulu-1
+    span:
+    - body
+    - 20
+    - 20
+  label: 之二
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0054_T_002-mulu-2
+    span:
+    - body
+    - 36
+    - 36
+  label: 唐洛京聖善寺善無畏傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0054_T_002-mulu-3
+    span:
+    - body
+    - 2554
+    - 2554
+  label: 唐洛京智慧傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0054_T_002-mulu-4
+    span:
+    - body
+    - 3464
+    - 3464
+  label: 唐玉華寺玄覺傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0054_T_002-mulu-5
+    span:
+    - body
+    - 3576
+    - 3576
+  label: 唐益州多寶寺道因傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0054_T_002-mulu-6
+    span:
+    - body
+    - 4466
+    - 4466
+  label: 唐波凌國智賢傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0054_T_002-mulu-7
+    span:
+    - body
+    - 4650
+    - 4650
+  label: 唐洛京白馬寺覺救傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0054_T_002-mulu-8
+    span:
+    - body
+    - 4777
+    - 4777
+  label: 唐五臺山佛陀波利傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0054_T_002-mulu-9
+    span:
+    - body
+    - 5581
+    - 5581
+  label: 唐尊法傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0054_T_002-mulu-10
+    span:
+    - body
+    - 5702
+    - 5702
+  label: 唐西京慧日寺無極高傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0054_T_002-mulu-11
+    span:
+    - body
+    - 5950
+    - 5950
+  label: 唐廣州制止寺極量傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0054_T_002-mulu-12
+    span:
+    - body
+    - 6195
+    - 6195
+  label: 唐洛京大遍空寺實叉難陀傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0054_T_002-mulu-13
+    span:
+    - body
+    - 6661
+    - 6661
+  label: 周西京廣福寺日照傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0054_T_002-mulu-14
+    span:
+    - body
+    - 6921
+    - 6921
+  label: 周洛京魏國東寺天智傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0054_T_002-mulu-15
+    span:
+    - body
+    - 7059
+    - 7059
+  label: 周洛京佛授記寺慧智傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0054_T_002-mulu-16
+    span:
+    - body
+    - 7301
+    - 7301
+  label: 周洛京寂友傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6r0054_T_003-juan-start
+    span:
+    - body
+    - 0
+    - 7713
+  label: 宋高僧傳卷第三
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6r0054_T_003-mulu-1
+    span:
+    - body
+    - 20
+    - 20
+  label: 之三
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6r0054_T_003-mulu-2
+    span:
+    - body
+    - 36
+    - 36
+  label: 唐京師總持寺智通傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6r0054_T_003-mulu-3
+    span:
+    - body
+    - 243
+    - 243
+  label: 唐京師奉恩寺智嚴傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6r0054_T_003-mulu-4
+    span:
+    - body
+    - 422
+    - 422
+  label: 唐洛京天竺寺寶思惟傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6r0054_T_003-mulu-5
+    span:
+    - body
+    - 706
+    - 706
+  label: 唐洛京長壽寺菩提流志傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6r0054_T_003-mulu-6
+    span:
+    - body
+    - 1340
+    - 1340
+  label: 唐羅浮山石樓寺懷迪傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6r0054_T_003-mulu-7
+    span:
+    - body
+    - 1589
+    - 1589
+  label: 唐京兆慈恩寺寂默傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6r0054_T_003-mulu-8
+    span:
+    - body
+    - 1818
+    - 1818
+  label: 唐丘慈國蓮華寺蓮華精進傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6r0054_T_003-mulu-9
+    span:
+    - body
+    - 2026
+    - 2026
+  label: 唐北庭龍興寺戒法傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6r0054_T_003-mulu-10
+    span:
+    - body
+    - 2247
+    - 2247
+  label: 唐蓮華傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6r0054_T_003-mulu-11
+    span:
+    - body
+    - 2520
+    - 2520
+  label: 唐大聖千福寺飛錫傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6r0054_T_003-mulu-12
+    span:
+    - body
+    - 2784
+    - 2784
+  label: 唐京師大安國寺子隣傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6r0054_T_003-mulu-13
+    span:
+    - body
+    - 3324
+    - 3324
+  label: 唐醴泉寺般若傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6r0054_T_003-mulu-14
+    span:
+    - body
+    - 3514
+    - 3514
+  label: 唐上都章敬寺悟空傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6r0054_T_003-mulu-15
+    span:
+    - body
+    - 4143
+    - 4143
+  label: 唐京師滿月傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6r0054_T_004-juan-start
+    span:
+    - body
+    - 0
+    - 8888
+  label: 宋高僧傳卷第四
+  type: juan
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6r0054_T_004-mulu-1
+    span:
+    - body
+    - 20
+    - 20
+  label: 2 義解篇
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6r0054_T_004-mulu-2
+    span:
+    - body
+    - 20
+    - 20
+  label: 之一
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6r0054_T_004-mulu-3
+    span:
+    - body
+    - 37
+    - 37
+  label: 唐京兆大慈恩寺窺基傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6r0054_T_004-mulu-4
+    span:
+    - body
+    - 1709
+    - 1709
+  label: 唐京師西明寺道世傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6r0054_T_004-mulu-5
+    span:
+    - body
+    - 2125
+    - 2125
+  label: 唐京兆大慈恩寺普光傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6r0054_T_004-mulu-6
+    span:
+    - body
+    - 2357
+    - 2357
+  label: 唐京兆大慈恩寺法寶傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6r0054_T_004-mulu-7
+    span:
+    - body
+    - 2573
+    - 2573
+  label: 唐京師西明寺圓測傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6r0054_T_004-mulu-8
+    span:
+    - body
+    - 2738
+    - 2738
+  label: 唐京師安國寺元康傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6r0054_T_004-mulu-9
+    span:
+    - body
+    - 3241
+    - 3241
+  label: 唐簡州福聚寺靖邁傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6r0054_T_004-mulu-10
+    span:
+    - body
+    - 3471
+    - 3471
+  label: 唐新羅國順璟傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6r0054_T_004-mulu-11
+    span:
+    - body
+    - 4023
+    - 4023
+  label: 唐京兆大慈恩寺嘉尚傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6r0054_T_004-mulu-12
+    span:
+    - body
+    - 4321
+    - 4321
+  label: 唐淄州慧沼傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6r0054_T_004-mulu-13
+    span:
+    - body
+    - 4532
+    - 4532
+  label: 唐京兆大慈恩寺彥悰傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6r0054_T_004-mulu-14
+    span:
+    - body
+    - 4789
+    - 4789
+  label: 唐新羅國義湘傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6r0054_T_004-mulu-15
+    span:
+    - body
+    - 5726
+    - 5726
+  label: 唐京兆大慈恩寺義忠傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6r0054_T_004-mulu-16
+    span:
+    - body
+    - 6212
+    - 6212
+  label: 唐新羅國黃龍寺元曉傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6r0054_T_004-mulu-17
+    span:
+    - body
+    - 7055
+    - 7055
+  label: 周京兆崇福寺神楷傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6r0054_T_004-mulu-18
+    span:
+    - body
+    - 7427
+    - 7427
+  label: 周京兆廣福寺會隱傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6r0054_T_004-mulu-19
+    span:
+    - body
+    - 7550
+    - 7550
+  label: 周虎丘山寺僧瑗傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6r0054_T_004-mulu-20
+    span:
+    - body
+    - 8055
+    - 8055
+  label: 唐會稽山妙喜寺印宗傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6r0054_T_004-mulu-21
+    span:
+    - body
+    - 8344
+    - 8344
+  label: 唐太原府崇福寺宗哲傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6r0054_T_004-mulu-22
+    span:
+    - body
+    - 8562
+    - 8562
+  label: 唐洛京佛授記寺德感傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6r0054_T_004-mulu-23
+    span:
+    - body
+    - 8761
+    - 8761
+  label: 唐太原崇福寺浮丘傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6r0054_T_005-juan-start
+    span:
+    - body
+    - 0
+    - 8645
+  label: 宋高僧傳卷第五
+  type: juan
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6r0054_T_005-mulu-1
+    span:
+    - body
+    - 20
+    - 20
+  label: 之二
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6r0054_T_005-mulu-2
+    span:
+    - body
+    - 36
+    - 36
+  label: 周洛京佛授記寺法藏傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6r0054_T_005-mulu-3
+    span:
+    - body
+    - 521
+    - 521
+  label: 唐荊州玉泉寺恒景傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6r0054_T_005-mulu-4
+    span:
+    - body
+    - 839
+    - 839
+  label: 唐中嶽嵩陽寺一行傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6r0054_T_005-mulu-5
+    span:
+    - body
+    - 2512
+    - 2512
+  label: 唐京兆西崇福寺智昇傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6r0054_T_005-mulu-6
+    span:
+    - body
+    - 2742
+    - 2742
+  label: 唐中大雲寺圓暉傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6r0054_T_005-mulu-7
+    span:
+    - body
+    - 2923
+    - 2923
+  label: 唐京兆華嚴寺玄逸傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6r0054_T_005-mulu-8
+    span:
+    - body
+    - 3250
+    - 3250
+  label: 唐長安青龍寺道氤傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6r0054_T_005-mulu-9
+    span:
+    - body
+    - 4360
+    - 4360
+  label: 唐京師安國寺良賁傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6r0054_T_005-mulu-10
+    span:
+    - body
+    - 5229
+    - 5229
+  label: 唐越州禮宗傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6r0054_T_005-mulu-11
+    span:
+    - body
+    - 5630
+    - 5630
+  label: 唐錢塘天竺寺法詵傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6r0054_T_005-mulu-12
+    span:
+    - body
+    - 5987
+    - 5987
+  label: 唐京師興善寺潛真傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6r0054_T_005-mulu-13
+    span:
+    - body
+    - 6748
+    - 6748
+  label: 唐代州五臺山清涼寺澄觀傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6r0054_T_005-mulu-14
+    span:
+    - body
+    - 7956
+    - 7956
+  label: 唐京師西明寺良秀傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6r0054_T_005-mulu-15
+    span:
+    - body
+    - 8440
+    - 8440
+  label: 唐京師西明寺慧琳傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6r0054_T_006-juan-start
+    span:
+    - body
+    - 0
+    - 9377
+  label: 宋高僧傳卷第六
+  type: juan
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6r0054_T_006-mulu-1
+    span:
+    - body
+    - 20
+    - 20
+  label: 之三
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6r0054_T_006-mulu-2
+    span:
+    - body
+    - 36
+    - 36
+  label: 唐京師崇福寺惟慤傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6r0054_T_006-mulu-3
+    span:
+    - body
+    - 437
+    - 437
+  label: 唐京師千福寺懷感傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6r0054_T_006-mulu-4
+    span:
+    - body
+    - 647
+    - 647
+  label: 唐吳興法海傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6r0054_T_006-mulu-5
+    span:
+    - body
+    - 798
+    - 798
+  label: 唐洛京佛授記寺慧苑傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6r0054_T_006-mulu-6
+    span:
+    - body
+    - 1025
+    - 1025
+  label: 唐處州法華寺智威傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6r0054_T_006-mulu-7
+    span:
+    - body
+    - 1292
+    - 1292
+  label: 唐台州國清寺湛然傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6r0054_T_006-mulu-8
+    span:
+    - body
+    - 2350
+    - 2350
+  label: 唐蘇州開元寺元浩傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6r0054_T_006-mulu-9
+    span:
+    - body
+    - 3036
+    - 3036
+  label: 唐越州暨陽杭烏山智藏傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6r0054_T_006-mulu-10
+    span:
+    - body
+    - 3258
+    - 3258
+  label: 唐梓州慧義寺神清傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6r0054_T_006-mulu-11
+    span:
+    - body
+    - 3851
+    - 3851
+  label: 唐京師大安國寺端甫傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6r0054_T_006-mulu-12
+    span:
+    - body
+    - 4722
+    - 4722
+  label: 唐圭峯草堂寺宗密傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6r0054_T_006-mulu-13
+    span:
+    - body
+    - 6503
+    - 6503
+  label: 唐京師西明寺乘恩傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6r0054_T_006-mulu-14
+    span:
+    - body
+    - 6725
+    - 6725
+  label: 唐彭州丹景山知玄傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6r0054_T_006-mulu-15
+    span:
+    - body
+    - 8751
+    - 8751
+  label: 唐京兆大安國寺僧徹傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6r0054_T_007-juan-start
+    span:
+    - body
+    - 0
+    - 11890
+  label: 宋高僧傳卷第七
+  type: juan
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6r0054_T_007-mulu-1
+    span:
+    - body
+    - 20
+    - 20
+  label: 之四
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6r0054_T_007-mulu-2
+    span:
+    - body
+    - 37
+    - 37
+  label: 唐五臺山華嚴寺志遠傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6r0054_T_007-mulu-3
+    span:
+    - body
+    - 712
+    - 712
+  label: 唐越州應天山寺希圓傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6r0054_T_007-mulu-4
+    span:
+    - body
+    - 1170
+    - 1170
+  label: 唐絳州龍興寺木塔院玄約傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6r0054_T_007-mulu-5
+    span:
+    - body
+    - 1393
+    - 1393
+  label: 梁滑州明福寺彥暉傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6r0054_T_007-mulu-6
+    span:
+    - body
+    - 1830
+    - 1830
+  label: 梁今東京相國寺歸嶼傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6r0054_T_007-mulu-7
+    span:
+    - body
+    - 2289
+    - 2289
+  label: 後唐洛陽長水令諲傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6r0054_T_007-mulu-8
+    span:
+    - body
+    - 2477
+    - 2477
+  label: 後唐定州開元寺貞辯傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6r0054_T_007-mulu-9
+    span:
+    - body
+    - 2778
+    - 2778
+  label: 後唐會稽郡大善寺虛受傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6r0054_T_007-mulu-10
+    span:
+    - body
+    - 3233
+    - 3233
+  label: 後唐杭州龍興寺可周傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6r0054_T_007-mulu-11
+    span:
+    - body
+    - 3518
+    - 3518
+  label: 後唐今東京相國寺貞誨傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6r0054_T_007-mulu-12
+    span:
+    - body
+    - 3947
+    - 3947
+  label: 後唐洛京長壽寺可止傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6r0054_T_007-mulu-13
+    span:
+    - body
+    - 4868
+    - 4868
+  label: 漢太原崇福寺巨岷傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6r0054_T_007-mulu-14
+    span:
+    - body
+    - 5336
+    - 5336
+  label: 漢棣州開元寺恒超傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6r0054_T_007-mulu-15
+    span:
+    - body
+    - 6156
+    - 6156
+  label: 漢洛京法林院僧照傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6r0054_T_007-mulu-16
+    span:
+    - body
+    - 6502
+    - 6502
+  label: 漢洛陽天宮寺從隱傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6r0054_T_007-mulu-17
+    span:
+    - body
+    - 6804
+    - 6804
+  label: 漢杭州龍興寺宗季傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6r0054_T_007-mulu-18
+    span:
+    - body
+    - 7134
+    - 7134
+  label: 周魏府觀音院智佺傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6r0054_T_007-mulu-19
+    span:
+    - body
+    - 7506
+    - 7506
+  label: 宋秀州靈光寺皓端傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6r0054_T_007-mulu-20
+    span:
+    - body
+    - 7854
+    - 7854
+  label: 宋東京天清寺傅章傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6r0054_T_007-mulu-21
+    span:
+    - body
+    - 8238
+    - 8238
+  label: 宋并州崇福寺佛山院繼倫傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6r0054_T_007-mulu-22
+    span:
+    - body
+    - 8450
+    - 8450
+  label: 宋齊州開元寺義楚傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6r0054_T_007-mulu-23
+    span:
+    - body
+    - 8877
+    - 8877
+  label: 宋杭州慈光院晤恩傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6r0054_T_007-mulu-24
+    span:
+    - body
+    - 9540
+    - 9540
+  label: 宋天台山螺溪傳教院義寂傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6r0054_T_008-juan-start
+    span:
+    - body
+    - 0
+    - 8439
+  label: 宋高僧傳卷第八
+  type: juan
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6r0054_T_008-mulu-1
+    span:
+    - body
+    - 20
+    - 20
+  label: 3 習禪篇
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6r0054_T_008-mulu-2
+    span:
+    - body
+    - 20
+    - 20
+  label: 之一
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6r0054_T_008-mulu-3
+    span:
+    - body
+    - 36
+    - 36
+  label: 唐蘄州東山弘忍傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6r0054_T_008-mulu-4
+    span:
+    - body
+    - 739
+    - 739
+  label: 唐韶州今南華寺慧能傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6r0054_T_008-mulu-5
+    span:
+    - body
+    - 2543
+    - 2543
+  label: 唐荊州當陽山度門寺神秀傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6r0054_T_008-mulu-6
+    span:
+    - body
+    - 3325
+    - 3325
+  label: 唐袁州蒙山慧明傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6r0054_T_008-mulu-7
+    span:
+    - body
+    - 3596
+    - 3596
+  label: 唐洛京荷澤寺神會傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6r0054_T_008-mulu-8
+    span:
+    - body
+    - 4304
+    - 4304
+  label: 唐潤州竹林寺曇璀傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6r0054_T_008-mulu-9
+    span:
+    - body
+    - 4851
+    - 4851
+  label: 唐金陵延祚寺法持傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6r0054_T_008-mulu-10
+    span:
+    - body
+    - 5101
+    - 5101
+  label: 唐越州雲門寺道亮傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6r0054_T_008-mulu-11
+    span:
+    - body
+    - 5292
+    - 5292
+  label: 唐荊州碧㵎寺道俊傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6r0054_T_008-mulu-12
+    span:
+    - body
+    - 5413
+    - 5413
+  label: 唐溫州龍興寺玄覺傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6r0054_T_008-mulu-13
+    span:
+    - body
+    - 6082
+    - 6082
+  label: 唐金陵天保寺智威傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6r0054_T_008-mulu-14
+    span:
+    - body
+    - 6600
+    - 6600
+  label: 唐睦州龍興寺慧朗傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6r0054_T_008-mulu-15
+    span:
+    - body
+    - 7331
+    - 7331
+  label: 唐鄆州安國院巨方傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6r0054_T_008-mulu-16
+    span:
+    - body
+    - 7854
+    - 7854
+  label: 唐郢州大佛山香育傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6r0054_T_008-mulu-17
+    span:
+    - body
+    - 8155
+    - 8155
+  label: 唐兗州東嶽降魔藏師傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6r0054_T_009-juan-start
+    span:
+    - body
+    - 0
+    - 7782
+  label: 宋高僧傳卷第九
+  type: juan
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6r0054_T_009-mulu-1
+    span:
+    - body
+    - 20
+    - 20
+  label: 之二
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6r0054_T_009-mulu-2
+    span:
+    - body
+    - 36
+    - 36
+  label: 唐京兆慈恩寺義福傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6r0054_T_009-mulu-3
+    span:
+    - body
+    - 526
+    - 526
+  label: 唐京師興唐寺普寂傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6r0054_T_009-mulu-4
+    span:
+    - body
+    - 1002
+    - 1002
+  label: 唐南嶽觀音臺懷讓傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6r0054_T_009-mulu-5
+    span:
+    - body
+    - 1493
+    - 1493
+  label: 唐京師大安國寺楞伽院靈著傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6r0054_T_009-mulu-6
+    span:
+    - body
+    - 2003
+    - 2003
+  label: 唐潤州幽棲寺玄素傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6r0054_T_009-mulu-7
+    span:
+    - body
+    - 2837
+    - 2837
+  label: 唐均州武當山慧忠傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6r0054_T_009-mulu-8
+    span:
+    - body
+    - 4411
+    - 4411
+  label: 唐太原甘泉寺志賢傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6r0054_T_009-mulu-9
+    span:
+    - body
+    - 4641
+    - 4641
+  label: 唐黃龍山惟忠傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6r0054_T_009-mulu-10
+    span:
+    - body
+    - 4827
+    - 4827
+  label: 唐南嶽石頭山希遷傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6r0054_T_009-mulu-11
+    span:
+    - body
+    - 5320
+    - 5320
+  label: 唐成都府淨眾寺神會傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6r0054_T_009-mulu-12
+    span:
+    - body
+    - 5617
+    - 5617
+  label: 唐杭州徑山法欽傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6r0054_T_009-mulu-13
+    span:
+    - body
+    - 6543
+    - 6543
+  label: 唐壽春三峯山道樹傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6r0054_T_009-mulu-14
+    span:
+    - body
+    - 6915
+    - 6915
+  label: 唐陝州迴鑾寺慧空傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6r0054_T_009-mulu-15
+    span:
+    - body
+    - 7327
+    - 7327
+  label: 唐洛京龍興寺崇珪傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6r0054_T_010-juan-start
+    span:
+    - body
+    - 0
+    - 7683
+  label: 宋高僧傳卷第十
+  type: juan
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6r0054_T_010-mulu-1
+    span:
+    - body
+    - 20
+    - 20
+  label: 之三
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6r0054_T_010-mulu-2
+    span:
+    - body
+    - 36
+    - 36
+  label: 唐洪州開元寺道一傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6r0054_T_010-mulu-3
+    span:
+    - body
+    - 1072
+    - 1072
+  label: 唐宣州靈湯泉蘭若志滿傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6r0054_T_010-mulu-4
+    span:
+    - body
+    - 1222
+    - 1222
+  label: 唐沂州寶真院光瑤傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6r0054_T_010-mulu-5
+    span:
+    - body
+    - 1446
+    - 1446
+  label: 唐揚州華林寺靈坦傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6r0054_T_010-mulu-6
+    span:
+    - body
+    - 2125
+    - 2125
+  label: 唐唐州紫玉山道通傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6r0054_T_010-mulu-7
+    span:
+    - body
+    - 2517
+    - 2517
+  label: 唐雍京章敬寺懷暉傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6r0054_T_010-mulu-8
+    span:
+    - body
+    - 2776
+    - 2776
+  label: 唐京兆興善寺惟寬傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6r0054_T_010-mulu-9
+    span:
+    - body
+    - 3213
+    - 3213
+  label: 唐天台山佛窟巖遺則傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6r0054_T_010-mulu-10
+    span:
+    - body
+    - 3754
+    - 3754
+  label: 唐婺州五洩山靈默傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6r0054_T_010-mulu-11
+    span:
+    - body
+    - 4146
+    - 4146
+  label: 唐荊州天皇寺道悟傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6r0054_T_010-mulu-12
+    span:
+    - body
+    - 5695
+    - 5695
+  label: 唐鄴都圓寂傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6r0054_T_010-mulu-13
+    span:
+    - body
+    - 6077
+    - 6077
+  label: 唐袁州陽岐山甄叔傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6r0054_T_010-mulu-14
+    span:
+    - body
+    - 6402
+    - 6402
+  label: 唐新吳百丈山懷海傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6r0054_T_010-mulu-15
+    span:
+    - body
+    - 6910
+    - 6910
+  label: 唐潭州翠微院恒月傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6r0054_T_010-mulu-16
+    span:
+    - body
+    - 7226
+    - 7226
+  label: 唐襄州夾石山思公傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6r0054_T_010-mulu-17
+    span:
+    - body
+    - 7503
+    - 7503
+  label: 唐定州大像山定真院石藏傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6r0054_T_011-juan-start
+    span:
+    - body
+    - 0
+    - 8217
+  label: 宋高僧傳卷第十一
+  type: juan
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6r0054_T_011-mulu-1
+    span:
+    - body
+    - 19
+    - 19
+  label: 之四
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6r0054_T_011-mulu-2
+    span:
+    - body
+    - 36
+    - 36
+  label: 唐洛京伏牛山自在傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6r0054_T_011-mulu-3
+    span:
+    - body
+    - 879
+    - 879
+  label: 唐汾州開元寺無業傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6r0054_T_011-mulu-4
+    span:
+    - body
+    - 2083
+    - 2083
+  label: 唐長沙東寺如會傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6r0054_T_011-mulu-5
+    span:
+    - body
+    - 2326
+    - 2326
+  label: 唐南陽丹霞山天然傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6r0054_T_011-mulu-6
+    span:
+    - body
+    - 2619
+    - 2619
+  label: 唐常州芙蓉山太毓傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6r0054_T_011-mulu-7
+    span:
+    - body
+    - 3110
+    - 3110
+  label: 唐南嶽西園蘭若曇藏傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6r0054_T_011-mulu-8
+    span:
+    - body
+    - 3540
+    - 3540
+  label: 唐鄂州大寂院無等傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6r0054_T_011-mulu-9
+    span:
+    - body
+    - 3737
+    - 3737
+  label: 唐天目山千頃院明覺傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6r0054_T_011-mulu-10
+    span:
+    - body
+    - 4013
+    - 4013
+  label: 唐杭州秦望山圓脩傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6r0054_T_011-mulu-11
+    span:
+    - body
+    - 4301
+    - 4301
+  label: 唐池州南泉院普願傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6r0054_T_011-mulu-12
+    span:
+    - body
+    - 4877
+    - 4877
+  label: 唐澧陽雲巖寺曇晟傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6r0054_T_011-mulu-13
+    span:
+    - body
+    - 5121
+    - 5121
+  label: 唐荊州福壽寺甄公傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6r0054_T_011-mulu-14
+    span:
+    - body
+    - 5301
+    - 5301
+  label: 唐趙州東院從諗傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6r0054_T_011-mulu-15
+    span:
+    - body
+    - 5493
+    - 5493
+  label: 唐京兆華嚴寺智藏傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6r0054_T_011-mulu-16
+    span:
+    - body
+    - 5640
+    - 5640
+  label: 唐潭州道吾山圓智傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6r0054_T_011-mulu-17
+    span:
+    - body
+    - 5830
+    - 5830
+  label: 唐明州大梅山法常傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6r0054_T_011-mulu-18
+    span:
+    - body
+    - 6221
+    - 6221
+  label: 唐揚州慧照寺崇演傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6r0054_T_011-mulu-19
+    span:
+    - body
+    - 6401
+    - 6401
+  label: 唐杭州鹽官海昌院齊安傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6r0054_T_011-mulu-20
+    span:
+    - body
+    - 7092
+    - 7092
+  label: 唐京師聖壽寺恒政傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6r0054_T_011-mulu-21
+    span:
+    - body
+    - 7677
+    - 7677
+  label: 唐大溈山靈祐傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6r0054_T_011-mulu-22
+    span:
+    - body
+    - 8066
+    - 8066
+  label: 唐黃州九井山玄策傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6r0054_T_012-juan-start
+    span:
+    - body
+    - 0
+    - 8695
+  label: 宋高僧傳卷第十二
+  type: juan
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6r0054_T_012-mulu-1
+    span:
+    - body
+    - 20
+    - 20
+  label: 之五
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6r0054_T_012-mulu-2
+    span:
+    - body
+    - 36
+    - 36
+  label: 唐杭州大慈山寰中傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6r0054_T_012-mulu-3
+    span:
+    - body
+    - 402
+    - 402
+  label: 唐洛陽韶山寰普傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6r0054_T_012-mulu-4
+    span:
+    - body
+    - 504
+    - 504
+  label: 唐衡山昂頭峯日照傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6r0054_T_012-mulu-5
+    span:
+    - body
+    - 702
+    - 702
+  label: 唐朗州德山院宣鑒傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6r0054_T_012-mulu-6
+    span:
+    - body
+    - 1027
+    - 1027
+  label: 唐明州棲心寺藏奐傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6r0054_T_012-mulu-7
+    span:
+    - body
+    - 1689
+    - 1689
+  label: 唐真定府臨濟院義玄傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6r0054_T_012-mulu-8
+    span:
+    - body
+    - 1812
+    - 1812
+  label: 唐洛京廣愛寺從諫傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6r0054_T_012-mulu-9
+    span:
+    - body
+    - 2645
+    - 2645
+  label: 唐洪州洞山良价傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6r0054_T_012-mulu-10
+    span:
+    - body
+    - 2924
+    - 2924
+  label: 唐蘇州藏廙傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6r0054_T_012-mulu-11
+    span:
+    - body
+    - 3338
+    - 3338
+  label: 唐福州怡山院大安傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6r0054_T_012-mulu-12
+    span:
+    - body
+    - 3736
+    - 3736
+  label: 唐長沙石霜山慶諸傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6r0054_T_012-mulu-13
+    span:
+    - body
+    - 4574
+    - 4574
+  label: 唐洪州雲居山道膺傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6r0054_T_012-mulu-14
+    span:
+    - body
+    - 4993
+    - 4993
+  label: 唐縉雲連雲院有緣傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6r0054_T_012-mulu-15
+    span:
+    - body
+    - 5304
+    - 5304
+  label: 唐福州雪峯廣福院義存傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6r0054_T_012-mulu-16
+    span:
+    - body
+    - 6541
+    - 6541
+  label: 唐朗州蘇溪元安傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6r0054_T_012-mulu-17
+    span:
+    - body
+    - 6689
+    - 6689
+  label: 唐明州雪竇院恒通傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6r0054_T_012-mulu-18
+    span:
+    - body
+    - 7125
+    - 7125
+  label: 唐袁州仰山慧寂傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6r0054_T_012-mulu-19
+    span:
+    - body
+    - 7412
+    - 7412
+  label: 唐天台紫凝山慧恭傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6r0054_T_012-mulu-20
+    span:
+    - body
+    - 7810
+    - 7810
+  label: 唐杭州龍泉院文喜傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6r0054_T_012-mulu-21
+    span:
+    - body
+    - 8390
+    - 8390
+  label: 唐明州伏龍山惟靖傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 13
+    marker_id: KR6r0054_T_013-juan-start
+    span:
+    - body
+    - 0
+    - 7760
+  label: 宋高僧傳卷第十三
+  type: juan
+  level: 1
+- ref:
+    seq: 13
+    marker_id: KR6r0054_T_013-mulu-1
+    span:
+    - body
+    - 20
+    - 20
+  label: 之六
+  type: mulu
+  level: 1
+- ref:
+    seq: 13
+    marker_id: KR6r0054_T_013-mulu-2
+    span:
+    - body
+    - 683
+    - 683
+  label: 唐蘄州黃崗山法普傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 13
+    marker_id: KR6r0054_T_013-mulu-3
+    span:
+    - body
+    - 1030
+    - 1030
+  label: 梁鄧州香嚴山智閑傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 13
+    marker_id: KR6r0054_T_013-mulu-4
+    span:
+    - body
+    - 1362
+    - 1362
+  label: 梁撫州疎山光仁傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 13
+    marker_id: KR6r0054_T_013-mulu-5
+    span:
+    - body
+    - 1826
+    - 1826
+  label: 梁福州玄沙院師備傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 13
+    marker_id: KR6r0054_T_013-mulu-6
+    span:
+    - body
+    - 2130
+    - 2130
+  label: 梁河中府棲巖山存壽傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 13
+    marker_id: KR6r0054_T_013-mulu-7
+    span:
+    - body
+    - 2326
+    - 2326
+  label: 梁台州瑞巖院師彥傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 13
+    marker_id: KR6r0054_T_013-mulu-8
+    span:
+    - body
+    - 2675
+    - 2675
+  label: 梁撫州曹山本寂傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 13
+    marker_id: KR6r0054_T_013-mulu-9
+    span:
+    - body
+    - 2926
+    - 2926
+  label: 後唐漳州羅漢院桂琛傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 13
+    marker_id: KR6r0054_T_013-mulu-10
+    span:
+    - body
+    - 3383
+    - 3383
+  label: 後唐福州長慶院慧稜傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 13
+    marker_id: KR6r0054_T_013-mulu-11
+    span:
+    - body
+    - 3601
+    - 3601
+  label: 後唐杭州龍冊寺道怤傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 13
+    marker_id: KR6r0054_T_013-mulu-12
+    span:
+    - body
+    - 3858
+    - 3858
+  label: 晉會稽清化院全付傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 13
+    marker_id: KR6r0054_T_013-mulu-13
+    span:
+    - body
+    - 4423
+    - 4423
+  label: 晉永興永安院善靜傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 13
+    marker_id: KR6r0054_T_013-mulu-14
+    span:
+    - body
+    - 4956
+    - 4956
+  label: 周金陵清涼院文益傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 13
+    marker_id: KR6r0054_T_013-mulu-15
+    span:
+    - body
+    - 5400
+    - 5400
+  label: 周廬山佛手巖行因傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 13
+    marker_id: KR6r0054_T_013-mulu-16
+    span:
+    - body
+    - 6129
+    - 6129
+  label: 宋廬山圓通院緣德傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 13
+    marker_id: KR6r0054_T_013-mulu-17
+    span:
+    - body
+    - 6349
+    - 6349
+  label: 宋天台山德韶傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 14
+    marker_id: KR6r0054_T_014-juan-start
+    span:
+    - body
+    - 0
+    - 12115
+  label: 宋高僧傳卷第十四
+  type: juan
+  level: 1
+- ref:
+    seq: 14
+    marker_id: KR6r0054_T_014-mulu-1
+    span:
+    - body
+    - 20
+    - 20
+  label: 4 明律篇
+  type: mulu
+  level: 1
+- ref:
+    seq: 14
+    marker_id: KR6r0054_T_014-mulu-2
+    span:
+    - body
+    - 20
+    - 20
+  label: 之一
+  type: mulu
+  level: 1
+- ref:
+    seq: 14
+    marker_id: KR6r0054_T_014-mulu-3
+    span:
+    - body
+    - 36
+    - 36
+  label: 唐京兆西明寺道宣傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 14
+    marker_id: KR6r0054_T_014-mulu-4
+    span:
+    - body
+    - 1740
+    - 1740
+  label: 唐京兆恒濟寺道成傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 14
+    marker_id: KR6r0054_T_014-mulu-5
+    span:
+    - body
+    - 1986
+    - 1986
+  label: 唐京師崇聖寺文綱傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 14
+    marker_id: KR6r0054_T_014-mulu-6
+    span:
+    - body
+    - 3081
+    - 3081
+  label: 唐京師恒濟寺懷素傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 14
+    marker_id: KR6r0054_T_014-mulu-7
+    span:
+    - body
+    - 3786
+    - 3786
+  label: 唐光州道岸傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 14
+    marker_id: KR6r0054_T_014-mulu-8
+    span:
+    - body
+    - 4987
+    - 4987
+  label: 唐百濟國金山寺真表傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 14
+    marker_id: KR6r0054_T_014-mulu-9
+    span:
+    - body
+    - 6140
+    - 6140
+  label: 唐安州十力寺秀律師傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 14
+    marker_id: KR6r0054_T_014-mulu-10
+    span:
+    - body
+    - 6330
+    - 6330
+  label: 唐京師崇聖寺靈㟧傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 14
+    marker_id: KR6r0054_T_014-mulu-11
+    span:
+    - body
+    - 6467
+    - 6467
+  label: 唐京兆崇福寺滿意傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 14
+    marker_id: KR6r0054_T_014-mulu-12
+    span:
+    - body
+    - 6568
+    - 6568
+  label: 唐京兆西明寺崇業傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 14
+    marker_id: KR6r0054_T_014-mulu-13
+    span:
+    - body
+    - 6737
+    - 6737
+  label: 唐越州法華山寺玄儼傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 14
+    marker_id: KR6r0054_T_014-mulu-14
+    span:
+    - body
+    - 7918
+    - 7918
+  label: 唐杭州靈智寺德秀傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 14
+    marker_id: KR6r0054_T_014-mulu-15
+    span:
+    - body
+    - 8066
+    - 8066
+  label: 唐開業寺愛同傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 14
+    marker_id: KR6r0054_T_014-mulu-16
+    span:
+    - body
+    - 8252
+    - 8252
+  label: 唐五臺山詮律師傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 14
+    marker_id: KR6r0054_T_014-mulu-17
+    span:
+    - body
+    - 8386
+    - 8386
+  label: 唐揚州龍興寺法慎傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 14
+    marker_id: KR6r0054_T_014-mulu-18
+    span:
+    - body
+    - 9225
+    - 9225
+  label: 唐杭州華嚴寺道光傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 14
+    marker_id: KR6r0054_T_014-mulu-19
+    span:
+    - body
+    - 9466
+    - 9466
+  label: 唐揚州大雲寺鑒真傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 14
+    marker_id: KR6r0054_T_014-mulu-20
+    span:
+    - body
+    - 10198
+    - 10198
+  label: 唐杭州天竺山靈隱寺守直傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 14
+    marker_id: KR6r0054_T_014-mulu-21
+    span:
+    - body
+    - 10580
+    - 10580
+  label: 唐洪州大明寺嚴峻傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 14
+    marker_id: KR6r0054_T_014-mulu-22
+    span:
+    - body
+    - 10800
+    - 10800
+  label: 唐會稽開元寺曇一傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 15
+    marker_id: KR6r0054_T_015-juan-start
+    span:
+    - body
+    - 0
+    - 9081
+  label: 宋高僧傳卷第十五
+  type: juan
+  level: 1
+- ref:
+    seq: 15
+    marker_id: KR6r0054_T_015-mulu-1
+    span:
+    - body
+    - 20
+    - 20
+  label: 之二
+  type: mulu
+  level: 1
+- ref:
+    seq: 15
+    marker_id: KR6r0054_T_015-mulu-2
+    span:
+    - body
+    - 36
+    - 36
+  label: 唐餘杭宜豐寺靈一傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 15
+    marker_id: KR6r0054_T_015-mulu-3
+    span:
+    - body
+    - 614
+    - 614
+  label: 唐吳郡東虎丘寺齊翰傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 15
+    marker_id: KR6r0054_T_015-mulu-4
+    span:
+    - body
+    - 909
+    - 909
+  label: 唐潤州招隱寺朗然傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 15
+    marker_id: KR6r0054_T_015-mulu-5
+    span:
+    - body
+    - 1290
+    - 1290
+  label: 唐越州稱心寺大義傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 15
+    marker_id: KR6r0054_T_015-mulu-6
+    span:
+    - body
+    - 1720
+    - 1720
+  label: 唐常州興寧寺義宣傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 15
+    marker_id: KR6r0054_T_015-mulu-7
+    span:
+    - body
+    - 2284
+    - 2284
+  label: 唐蘇州開元寺辯秀傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 15
+    marker_id: KR6r0054_T_015-mulu-8
+    span:
+    - body
+    - 2640
+    - 2640
+  label: 唐京師安國寺如淨傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 15
+    marker_id: KR6r0054_T_015-mulu-9
+    span:
+    - body
+    - 2886
+    - 2886
+  label: 唐漢州開照寺鑑源傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 15
+    marker_id: KR6r0054_T_015-mulu-10
+    span:
+    - body
+    - 3276
+    - 3276
+  label: 唐吳郡雙林寺志鴻傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 15
+    marker_id: KR6r0054_T_015-mulu-11
+    span:
+    - body
+    - 3499
+    - 3499
+  label: 唐京兆安國寺乘如傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 15
+    marker_id: KR6r0054_T_015-mulu-12
+    span:
+    - body
+    - 3721
+    - 3721
+  label: 唐襄州辯覺寺清江傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 15
+    marker_id: KR6r0054_T_015-mulu-13
+    span:
+    - body
+    - 4173
+    - 4173
+  label: 唐會稽雲門寺靈澈傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 15
+    marker_id: KR6r0054_T_015-mulu-14
+    span:
+    - body
+    - 4540
+    - 4540
+  label: 唐揚州慧照寺省躬傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 15
+    marker_id: KR6r0054_T_015-mulu-15
+    span:
+    - body
+    - 4857
+    - 4857
+  label: 唐吳郡包山神皓傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 15
+    marker_id: KR6r0054_T_015-mulu-16
+    span:
+    - body
+    - 5267
+    - 5267
+  label: 唐京師安國寺藏用傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 15
+    marker_id: KR6r0054_T_015-mulu-17
+    span:
+    - body
+    - 5555
+    - 5555
+  label: 唐湖州八聖道寺真乘傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 15
+    marker_id: KR6r0054_T_015-mulu-18
+    span:
+    - body
+    - 6058
+    - 6058
+  label: 唐杭州靈隱山道標傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 15
+    marker_id: KR6r0054_T_015-mulu-19
+    span:
+    - body
+    - 6836
+    - 6836
+  label: 唐衡嶽寺曇清傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 15
+    marker_id: KR6r0054_T_015-mulu-20
+    span:
+    - body
+    - 7124
+    - 7124
+  label: 唐京師西明寺圓照傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 16
+    marker_id: KR6r0054_T_016-juan-start
+    span:
+    - body
+    - 0
+    - 8631
+  label: 宋高僧傳卷第十六
+  type: juan
+  level: 1
+- ref:
+    seq: 16
+    marker_id: KR6r0054_T_016-mulu-1
+    span:
+    - body
+    - 20
+    - 20
+  label: 之三
+  type: mulu
+  level: 1
+- ref:
+    seq: 16
+    marker_id: KR6r0054_T_016-mulu-2
+    span:
+    - body
+    - 36
+    - 36
+  label: 唐朔方龍興寺辯才傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 16
+    marker_id: KR6r0054_T_016-mulu-3
+    span:
+    - body
+    - 525
+    - 525
+  label: 唐京師章信寺道澄傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 16
+    marker_id: KR6r0054_T_016-mulu-4
+    span:
+    - body
+    - 784
+    - 784
+  label: 唐鐘陵龍興寺清徹傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 16
+    marker_id: KR6r0054_T_016-mulu-5
+    span:
+    - body
+    - 994
+    - 994
+  label: 唐撫州景雲寺上恒傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 16
+    marker_id: KR6r0054_T_016-mulu-6
+    span:
+    - body
+    - 1262
+    - 1262
+  label: 唐錢塘永福寺慧琳傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 16
+    marker_id: KR6r0054_T_016-mulu-7
+    span:
+    - body
+    - 1646
+    - 1646
+  label: 唐江州興果寺神湊傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 16
+    marker_id: KR6r0054_T_016-mulu-8
+    span:
+    - body
+    - 2010
+    - 2010
+  label: 唐京兆聖壽寺慧靈傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 16
+    marker_id: KR6r0054_T_016-mulu-9
+    span:
+    - body
+    - 2378
+    - 2378
+  label: 唐吳郡破山寺常達傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 16
+    marker_id: KR6r0054_T_016-mulu-10
+    span:
+    - body
+    - 2721
+    - 2721
+  label: 唐越州開元寺丹甫傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 16
+    marker_id: KR6r0054_T_016-mulu-11
+    span:
+    - body
+    - 2888
+    - 2888
+  label: 唐吳郡嘉禾靈光寺法相傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 16
+    marker_id: KR6r0054_T_016-mulu-12
+    span:
+    - body
+    - 3241
+    - 3241
+  label: 唐天台山國清寺文舉傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 16
+    marker_id: KR6r0054_T_016-mulu-13
+    span:
+    - body
+    - 3526
+    - 3526
+  label: 唐會稽開元寺允文傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 16
+    marker_id: KR6r0054_T_016-mulu-14
+    span:
+    - body
+    - 4189
+    - 4189
+  label: 梁京兆西明寺慧則傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 16
+    marker_id: KR6r0054_T_016-mulu-15
+    span:
+    - body
+    - 4642
+    - 4642
+  label: 梁蘇州破山興福寺彥偁傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 16
+    marker_id: KR6r0054_T_016-mulu-16
+    span:
+    - body
+    - 4983
+    - 4983
+  label: 後唐天台山福田寺從禮傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 16
+    marker_id: KR6r0054_T_016-mulu-17
+    span:
+    - body
+    - 5435
+    - 5435
+  label: 後唐杭州真身寶塔寺景霄傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 16
+    marker_id: KR6r0054_T_016-mulu-18
+    span:
+    - body
+    - 5646
+    - 5646
+  label: 後唐東京相國寺貞峻傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 16
+    marker_id: KR6r0054_T_016-mulu-19
+    span:
+    - body
+    - 6047
+    - 6047
+  label: 漢錢塘千佛寺希覺傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 16
+    marker_id: KR6r0054_T_016-mulu-20
+    span:
+    - body
+    - 6633
+    - 6633
+  label: 周東京相國寺澄楚傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 17
+    marker_id: KR6r0054_T_017-juan-start
+    span:
+    - body
+    - 0
+    - 10855
+  label: 宋高僧傳卷第十七
+  type: juan
+  level: 1
+- ref:
+    seq: 17
+    marker_id: KR6r0054_T_017-mulu-1
+    span:
+    - body
+    - 20
+    - 20
+  label: 5 護法篇
+  type: mulu
+  level: 1
+- ref:
+    seq: 17
+    marker_id: KR6r0054_T_017-mulu-2
+    span:
+    - body
+    - 34
+    - 34
+  label: 唐京師大莊嚴寺威秀傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 17
+    marker_id: KR6r0054_T_017-mulu-3
+    span:
+    - body
+    - 372
+    - 372
+  label: 唐京兆大興善寺復禮傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 17
+    marker_id: KR6r0054_T_017-mulu-4
+    span:
+    - body
+    - 809
+    - 809
+  label: 唐京兆魏國寺惠立傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 17
+    marker_id: KR6r0054_T_017-mulu-5
+    span:
+    - body
+    - 1245
+    - 1245
+  label: 唐洛京佛授記寺玄嶷傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 17
+    marker_id: KR6r0054_T_017-mulu-6
+    span:
+    - body
+    - 1561
+    - 1561
+  label: 唐江陵府法明傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 17
+    marker_id: KR6r0054_T_017-mulu-7
+    span:
+    - body
+    - 2337
+    - 2337
+  label: 唐潤州石圯山神悟傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 17
+    marker_id: KR6r0054_T_017-mulu-8
+    span:
+    - body
+    - 2849
+    - 2849
+  label: 唐金陵鐘山元崇傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 17
+    marker_id: KR6r0054_T_017-mulu-9
+    span:
+    - body
+    - 3610
+    - 3610
+  label: 唐京兆大安國寺利涉傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 17
+    marker_id: KR6r0054_T_017-mulu-10
+    span:
+    - body
+    - 4307
+    - 4307
+  label: 唐越州焦山大曆寺神邕傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 17
+    marker_id: KR6r0054_T_017-mulu-11
+    span:
+    - body
+    - 5180
+    - 5180
+  label: 唐朗州藥山唯儼傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 17
+    marker_id: KR6r0054_T_017-mulu-12
+    span:
+    - body
+    - 6028
+    - 6028
+  label: 唐京師章信寺崇惠傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 17
+    marker_id: KR6r0054_T_017-mulu-13
+    span:
+    - body
+    - 6555
+    - 6555
+  label: 唐洛陽同德寺無名傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 17
+    marker_id: KR6r0054_T_017-mulu-14
+    span:
+    - body
+    - 6883
+    - 6883
+  label: 唐廬山歸宗寺智常傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 17
+    marker_id: KR6r0054_T_017-mulu-15
+    span:
+    - body
+    - 7268
+    - 7268
+  label: 唐杭州千頃山楚南傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 17
+    marker_id: KR6r0054_T_017-mulu-16
+    span:
+    - body
+    - 7687
+    - 7687
+  label: 唐南嶽七寶臺寺玄泰傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 17
+    marker_id: KR6r0054_T_017-mulu-17
+    span:
+    - body
+    - 7920
+    - 7920
+  label: 唐京兆福壽寺玄暢傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 17
+    marker_id: KR6r0054_T_017-mulu-18
+    span:
+    - body
+    - 8388
+    - 8388
+  label: 後唐南嶽般舟道場惟勁傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 17
+    marker_id: KR6r0054_T_017-mulu-19
+    span:
+    - body
+    - 8747
+    - 8747
+  label: 周洛京福先寺道丕傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 18
+    marker_id: KR6r0054_T_018-juan-start
+    span:
+    - body
+    - 0
+    - 10785
+  label: 宋高僧傳卷第十八
+  type: juan
+  level: 1
+- ref:
+    seq: 18
+    marker_id: KR6r0054_T_018-mulu-1
+    span:
+    - body
+    - 20
+    - 20
+  label: 6 感通篇
+  type: mulu
+  level: 1
+- ref:
+    seq: 18
+    marker_id: KR6r0054_T_018-mulu-2
+    span:
+    - body
+    - 20
+    - 20
+  label: 之一
+  type: mulu
+  level: 1
+- ref:
+    seq: 18
+    marker_id: KR6r0054_T_018-mulu-3
+    span:
+    - body
+    - 36
+    - 36
+  label: 後魏西涼府檀特師傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 18
+    marker_id: KR6r0054_T_018-mulu-4
+    span:
+    - body
+    - 348
+    - 348
+  label: 後魏晉陽河禿師傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 18
+    marker_id: KR6r0054_T_018-mulu-5
+    span:
+    - body
+    - 534
+    - 534
+  label: 陳新羅國玄光傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 18
+    marker_id: KR6r0054_T_018-mulu-6
+    span:
+    - body
+    - 1200
+    - 1200
+  label: 隋江都宮法喜傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 18
+    marker_id: KR6r0054_T_018-mulu-7
+    span:
+    - body
+    - 1782
+    - 1782
+  label: 隋洺州欽師傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 18
+    marker_id: KR6r0054_T_018-mulu-8
+    span:
+    - body
+    - 2149
+    - 2149
+  label: 唐泗州普光王寺僧伽傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 18
+    marker_id: KR6r0054_T_018-mulu-9
+    span:
+    - body
+    - 4179
+    - 4179
+  label: 唐嵩嶽少林寺慧安傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 18
+    marker_id: KR6r0054_T_018-mulu-10
+    span:
+    - body
+    - 4799
+    - 4799
+  label: 唐虢州閿鄉萬迴傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 18
+    marker_id: KR6r0054_T_018-mulu-11
+    span:
+    - body
+    - 6103
+    - 6103
+  label: 唐齊州靈巖寺道鑒傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 18
+    marker_id: KR6r0054_T_018-mulu-12
+    span:
+    - body
+    - 7313
+    - 7313
+  label: 唐武陵開元寺慧昭傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 18
+    marker_id: KR6r0054_T_018-mulu-13
+    span:
+    - body
+    - 8499
+    - 8499
+  label: 唐岸禪師傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 18
+    marker_id: KR6r0054_T_018-mulu-14
+    span:
+    - body
+    - 8744
+    - 8744
+  label: 唐會稽永欣寺後僧會傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 18
+    marker_id: KR6r0054_T_018-mulu-15
+    span:
+    - body
+    - 9317
+    - 9317
+  label: 唐京兆法海寺道英傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 18
+    marker_id: KR6r0054_T_018-mulu-16
+    span:
+    - body
+    - 9726
+    - 9726
+  label: 唐京兆法秀傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 18
+    marker_id: KR6r0054_T_018-mulu-17
+    span:
+    - body
+    - 10457
+    - 10457
+  label: 唐滑州龍興寺普明傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 19
+    marker_id: KR6r0054_T_019-juan-start
+    span:
+    - body
+    - 0
+    - 10626
+  label: 宋高僧傳卷第十九
+  type: juan
+  level: 1
+- ref:
+    seq: 19
+    marker_id: KR6r0054_T_019-mulu-1
+    span:
+    - body
+    - 20
+    - 20
+  label: 之二
+  type: mulu
+  level: 1
+- ref:
+    seq: 19
+    marker_id: KR6r0054_T_019-mulu-2
+    span:
+    - body
+    - 37
+    - 37
+  label: 唐嵩嶽破竈墮傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 19
+    marker_id: KR6r0054_T_019-mulu-3
+    span:
+    - body
+    - 267
+    - 267
+  label: 唐嵩嶽閑居寺元珪傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 19
+    marker_id: KR6r0054_T_019-mulu-4
+    span:
+    - body
+    - 1567
+    - 1567
+  label: 唐廬江灊山天柱寺惠符傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 19
+    marker_id: KR6r0054_T_019-mulu-5
+    span:
+    - body
+    - 1818
+    - 1818
+  label: 唐長安西明寺惠安傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 19
+    marker_id: KR6r0054_T_019-mulu-6
+    span:
+    - body
+    - 2350
+    - 2350
+  label: 唐西域安靜傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 19
+    marker_id: KR6r0054_T_019-mulu-7
+    span:
+    - body
+    - 2700
+    - 2700
+  label: 唐福州鐘山如一傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 19
+    marker_id: KR6r0054_T_019-mulu-8
+    span:
+    - body
+    - 2879
+    - 2879
+  label: 唐西域亡名傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 19
+    marker_id: KR6r0054_T_019-mulu-9
+    span:
+    - body
+    - 3344
+    - 3344
+  label: 唐京兆抱玉傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 19
+    marker_id: KR6r0054_T_019-mulu-10
+    span:
+    - body
+    - 3541
+    - 3541
+  label: 唐虢州閿鄉阿足師傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 19
+    marker_id: KR6r0054_T_019-mulu-11
+    span:
+    - body
+    - 3983
+    - 3983
+  label: 唐天台山封干師傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 19
+    marker_id: KR6r0054_T_019-mulu-12
+    span:
+    - body
+    - 5469
+    - 5469
+  label: 唐成都淨眾寺無相傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 19
+    marker_id: KR6r0054_T_019-mulu-13
+    span:
+    - body
+    - 6340
+    - 6340
+  label: 唐揚州西靈塔寺懷信傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 19
+    marker_id: KR6r0054_T_019-mulu-14
+    span:
+    - body
+    - 6733
+    - 6733
+  label: 唐陝府辛七師傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 19
+    marker_id: KR6r0054_T_019-mulu-15
+    span:
+    - body
+    - 6958
+    - 6958
+  label: 唐京師大安國寺和和傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 19
+    marker_id: KR6r0054_T_019-mulu-16
+    span:
+    - body
+    - 7216
+    - 7216
+  label: 唐揚州孝感寺廣陵大師傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 19
+    marker_id: KR6r0054_T_019-mulu-17
+    span:
+    - body
+    - 7692
+    - 7692
+  label: 唐南嶽山明瓚傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 19
+    marker_id: KR6r0054_T_019-mulu-18
+    span:
+    - body
+    - 8323
+    - 8323
+  label: 唐簡州慈雲寺待駕傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 19
+    marker_id: KR6r0054_T_019-mulu-19
+    span:
+    - body
+    - 8629
+    - 8629
+  label: 唐福州愛同寺懷道傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 19
+    marker_id: KR6r0054_T_019-mulu-20
+    span:
+    - body
+    - 8830
+    - 8830
+  label: 唐昇州莊嚴寺惠忠傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 19
+    marker_id: KR6r0054_T_019-mulu-21
+    span:
+    - body
+    - 9780
+    - 9780
+  label: 唐洛京天宮寺惠秀傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 19
+    marker_id: KR6r0054_T_019-mulu-22
+    span:
+    - body
+    - 10096
+    - 10096
+  label: 唐成都郫縣法定寺惟忠傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 20
+    marker_id: KR6r0054_T_020-juan-start
+    span:
+    - body
+    - 0
+    - 8805
+  label: 宋高僧傳卷第二十
+  type: juan
+  level: 1
+- ref:
+    seq: 20
+    marker_id: KR6r0054_T_020-mulu-1
+    span:
+    - body
+    - 20
+    - 20
+  label: 之三
+  type: mulu
+  level: 1
+- ref:
+    seq: 20
+    marker_id: KR6r0054_T_020-mulu-2
+    span:
+    - body
+    - 37
+    - 37
+  label: 唐資州山北蘭若處寂傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 20
+    marker_id: KR6r0054_T_020-mulu-3
+    span:
+    - body
+    - 390
+    - 390
+  label: 唐代州五臺山華嚴寺無著傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 20
+    marker_id: KR6r0054_T_020-mulu-4
+    span:
+    - body
+    - 1525
+    - 1525
+  label: 唐真定府普化傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 20
+    marker_id: KR6r0054_T_020-mulu-5
+    span:
+    - body
+    - 1736
+    - 1736
+  label: 唐漢州棲賢寺大川傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 20
+    marker_id: KR6r0054_T_020-mulu-6
+    span:
+    - body
+    - 2105
+    - 2105
+  label: 唐西域難陀傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 20
+    marker_id: KR6r0054_T_020-mulu-7
+    span:
+    - body
+    - 2653
+    - 2653
+  label: 唐壽州紫金山玄宗傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 20
+    marker_id: KR6r0054_T_020-mulu-8
+    span:
+    - body
+    - 2870
+    - 2870
+  label: 唐袁州陽岐山廣敷傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 20
+    marker_id: KR6r0054_T_020-mulu-9
+    span:
+    - body
+    - 3124
+    - 3124
+  label: 唐鄧州烏牙山圓震傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 20
+    marker_id: KR6r0054_T_020-mulu-10
+    span:
+    - body
+    - 3309
+    - 3309
+  label: 唐池州九華山化城寺地藏傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 20
+    marker_id: KR6r0054_T_020-mulu-11
+    span:
+    - body
+    - 3828
+    - 3828
+  label: 唐婺州金華山神暄傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 20
+    marker_id: KR6r0054_T_020-mulu-12
+    span:
+    - body
+    - 4211
+    - 4211
+  label: 唐澧州開元寺道行傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 20
+    marker_id: KR6r0054_T_020-mulu-13
+    span:
+    - body
+    - 4368
+    - 4368
+  label: 唐徐州安豐山懷空傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 20
+    marker_id: KR6r0054_T_020-mulu-14
+    span:
+    - body
+    - 4505
+    - 4505
+  label: 唐洛京慧林寺圓觀傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 20
+    marker_id: KR6r0054_T_020-mulu-15
+    span:
+    - body
+    - 5369
+    - 5369
+  label: 唐江州廬山五老峯法藏傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 20
+    marker_id: KR6r0054_T_020-mulu-16
+    span:
+    - body
+    - 5672
+    - 5672
+  label: 唐洛陽香山寺鑑空傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 20
+    marker_id: KR6r0054_T_020-mulu-17
+    span:
+    - body
+    - 6533
+    - 6533
+  label: 唐廣州羅浮山道行傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 20
+    marker_id: KR6r0054_T_020-mulu-18
+    span:
+    - body
+    - 6750
+    - 6750
+  label: 唐潞州普滿傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 20
+    marker_id: KR6r0054_T_020-mulu-19
+    span:
+    - body
+    - 6964
+    - 6964
+  label: 唐江陵府些些傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 20
+    marker_id: KR6r0054_T_020-mulu-20
+    span:
+    - body
+    - 7240
+    - 7240
+  label: 唐吳郡義師傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 20
+    marker_id: KR6r0054_T_020-mulu-21
+    span:
+    - body
+    - 7712
+    - 7712
+  label: 唐唐州雲秀山神鑒傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 20
+    marker_id: KR6r0054_T_020-mulu-22
+    span:
+    - body
+    - 7947
+    - 7947
+  label: 唐天台山國清寺清觀傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 20
+    marker_id: KR6r0054_T_020-mulu-23
+    span:
+    - body
+    - 8385
+    - 8385
+  label: 唐洪州黃蘗山希運傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 21
+    marker_id: KR6r0054_T_021-juan-start
+    span:
+    - body
+    - 0
+    - 8985
+  label: 宋高僧傳卷第二十一
+  type: juan
+  level: 1
+- ref:
+    seq: 21
+    marker_id: KR6r0054_T_021-mulu-1
+    span:
+    - body
+    - 20
+    - 20
+  label: 之四
+  type: mulu
+  level: 1
+- ref:
+    seq: 21
+    marker_id: KR6r0054_T_021-mulu-2
+    span:
+    - body
+    - 36
+    - 36
+  label: 唐五臺山法華院神英傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 21
+    marker_id: KR6r0054_T_021-mulu-3
+    span:
+    - body
+    - 460
+    - 460
+  label: 唐五臺山華嚴寺牛雲傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 21
+    marker_id: KR6r0054_T_021-mulu-4
+    span:
+    - body
+    - 1159
+    - 1159
+  label: 唐五臺山清涼寺道義傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 21
+    marker_id: KR6r0054_T_021-mulu-5
+    span:
+    - body
+    - 1408
+    - 1408
+  label: 唐五臺山竹林寺法照傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 21
+    marker_id: KR6r0054_T_021-mulu-6
+    span:
+    - body
+    - 3273
+    - 3273
+  label: 唐清涼山祕魔巖常遇傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 21
+    marker_id: KR6r0054_T_021-mulu-7
+    span:
+    - body
+    - 3819
+    - 3819
+  label: 唐成都府永安傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 21
+    marker_id: KR6r0054_T_021-mulu-8
+    span:
+    - body
+    - 4135
+    - 4135
+  label: 唐衢州靈石寺慧聞傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 21
+    marker_id: KR6r0054_T_021-mulu-9
+    span:
+    - body
+    - 4392
+    - 4392
+  label: 唐朔方靈武下院無漏傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 21
+    marker_id: KR6r0054_T_021-mulu-10
+    span:
+    - body
+    - 5136
+    - 5136
+  label: 唐杭州靈隱寺寶達傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 21
+    marker_id: KR6r0054_T_021-mulu-11
+    span:
+    - body
+    - 5401
+    - 5401
+  label: 唐代州北臺山隱峯傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 21
+    marker_id: KR6r0054_T_021-mulu-12
+    span:
+    - body
+    - 6048
+    - 6048
+  label: 唐興元府梁山寺上座亡名傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 21
+    marker_id: KR6r0054_T_021-mulu-13
+    span:
+    - body
+    - 6427
+    - 6427
+  label: 唐太原崇福寺文爽傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 21
+    marker_id: KR6r0054_T_021-mulu-14
+    span:
+    - body
+    - 6645
+    - 6645
+  label: 唐福州保福寺本淨傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 21
+    marker_id: KR6r0054_T_021-mulu-15
+    span:
+    - body
+    - 6843
+    - 6843
+  label: 唐成都府法聚寺法江傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 21
+    marker_id: KR6r0054_T_021-mulu-16
+    span:
+    - body
+    - 7184
+    - 7184
+  label: 唐彭州九隴茶籠山羅僧傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 21
+    marker_id: KR6r0054_T_021-mulu-17
+    span:
+    - body
+    - 7492
+    - 7492
+  label: 唐明州奉化縣契此傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 21
+    marker_id: KR6r0054_T_021-mulu-18
+    span:
+    - body
+    - 7716
+    - 7716
+  label: 唐鄴都開元寺智𮗿傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 21
+    marker_id: KR6r0054_T_021-mulu-19
+    span:
+    - body
+    - 8246
+    - 8246
+  label: 唐鳳翔府寗師傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 22
+    marker_id: KR6r0054_T_022-juan-start
+    span:
+    - body
+    - 0
+    - 7378
+  label: 宋高僧傳卷第二十二
+  type: juan
+  level: 1
+- ref:
+    seq: 22
+    marker_id: KR6r0054_T_022-mulu-1
+    span:
+    - body
+    - 19
+    - 19
+  label: 之五
+  type: mulu
+  level: 1
+- ref:
+    seq: 22
+    marker_id: KR6r0054_T_022-mulu-2
+    span:
+    - body
+    - 35
+    - 35
+  label: 後唐韶州靈樹院如敏傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 22
+    marker_id: KR6r0054_T_022-mulu-3
+    span:
+    - body
+    - 300
+    - 300
+  label: 後唐天台山全宰傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 22
+    marker_id: KR6r0054_T_022-mulu-4
+    span:
+    - body
+    - 489
+    - 489
+  label: 晉巴東懷濬傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 22
+    marker_id: KR6r0054_T_022-mulu-5
+    span:
+    - body
+    - 924
+    - 924
+  label: 晉閬州光國院行遵傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 22
+    marker_id: KR6r0054_T_022-mulu-6
+    span:
+    - body
+    - 1225
+    - 1225
+  label: 晉襄州亡名傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 22
+    marker_id: KR6r0054_T_022-mulu-7
+    span:
+    - body
+    - 1726
+    - 1726
+  label: 漢洛陽告成縣狂僧傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 22
+    marker_id: KR6r0054_T_022-mulu-8
+    span:
+    - body
+    - 2073
+    - 2073
+  label: 周偽蜀淨眾寺僧緘傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 22
+    marker_id: KR6r0054_T_022-mulu-9
+    span:
+    - body
+    - 3185
+    - 3185
+  label: 周杭州湖光院師簡傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 22
+    marker_id: KR6r0054_T_022-mulu-10
+    span:
+    - body
+    - 3434
+    - 3434
+  label: 宋明州乾符寺王羅漢傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 22
+    marker_id: KR6r0054_T_022-mulu-11
+    span:
+    - body
+    - 3592
+    - 3592
+  label: 宋潭州延壽院宗合傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 22
+    marker_id: KR6r0054_T_022-mulu-12
+    span:
+    - body
+    - 3891
+    - 3891
+  label: 宋卬州大邑靈鷲山寺點點師傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 22
+    marker_id: KR6r0054_T_022-mulu-13
+    span:
+    - body
+    - 4261
+    - 4261
+  label: 宋天台山智者禪院行滿傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 22
+    marker_id: KR6r0054_T_022-mulu-14
+    span:
+    - body
+    - 4553
+    - 4553
+  label: 宋魏府卯齋院法圓傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 23
+    marker_id: KR6r0054_T_023-juan-start
+    span:
+    - body
+    - 0
+    - 9186
+  label: 宋高僧傳卷第二十三
+  type: juan
+  level: 1
+- ref:
+    seq: 23
+    marker_id: KR6r0054_T_023-mulu-1
+    span:
+    - body
+    - 20
+    - 20
+  label: 7 遺身篇
+  type: mulu
+  level: 1
+- ref:
+    seq: 23
+    marker_id: KR6r0054_T_023-mulu-2
+    span:
+    - body
+    - 35
+    - 35
+  label: 唐汾州僧藏傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 23
+    marker_id: KR6r0054_T_023-mulu-3
+    span:
+    - body
+    - 238
+    - 238
+  label: 唐漢東山光寺正壽傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 23
+    marker_id: KR6r0054_T_023-mulu-4
+    span:
+    - body
+    - 627
+    - 627
+  label: 唐五臺山善住閣院無染傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 23
+    marker_id: KR6r0054_T_023-mulu-5
+    span:
+    - body
+    - 1468
+    - 1468
+  label: 唐成都府福感寺定蘭傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 23
+    marker_id: KR6r0054_T_023-mulu-6
+    span:
+    - body
+    - 1794
+    - 1794
+  label: 唐福州黃蘗山建福寺鴻休傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 23
+    marker_id: KR6r0054_T_023-mulu-7
+    span:
+    - body
+    - 2012
+    - 2012
+  label: 唐鄂州巖頭院全豁傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 23
+    marker_id: KR6r0054_T_023-mulu-8
+    span:
+    - body
+    - 2382
+    - 2382
+  label: 唐吳郡嘉興法空王寺元慧傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 23
+    marker_id: KR6r0054_T_023-mulu-9
+    span:
+    - body
+    - 2749
+    - 2749
+  label: 唐京兆菩提寺束草師傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 23
+    marker_id: KR6r0054_T_023-mulu-10
+    span:
+    - body
+    - 3010
+    - 3010
+  label: 唐南嶽蘭若行明傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 23
+    marker_id: KR6r0054_T_023-mulu-11
+    span:
+    - body
+    - 3348
+    - 3348
+  label: 晉太原永和三學院息塵傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 23
+    marker_id: KR6r0054_T_023-mulu-12
+    span:
+    - body
+    - 4103
+    - 4103
+  label: 晉天台山平田寺道育傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 23
+    marker_id: KR6r0054_T_023-mulu-13
+    span:
+    - body
+    - 4474
+    - 4474
+  label: 晉江州廬山香積庵景超傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 23
+    marker_id: KR6r0054_T_023-mulu-14
+    span:
+    - body
+    - 4695
+    - 4695
+  label: 晉鳳翔府法門寺志通傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 23
+    marker_id: KR6r0054_T_023-mulu-15
+    span:
+    - body
+    - 5272
+    - 5272
+  label: 晉朔方靈武永福寺道舟傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 23
+    marker_id: KR6r0054_T_023-mulu-16
+    span:
+    - body
+    - 5605
+    - 5605
+  label: 漢洛京廣愛寺洪真傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 23
+    marker_id: KR6r0054_T_023-mulu-17
+    span:
+    - body
+    - 5789
+    - 5789
+  label: 周錢塘報恩寺慧明傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 23
+    marker_id: KR6r0054_T_023-mulu-18
+    span:
+    - body
+    - 6019
+    - 6019
+  label: 周晉州慈雲寺普靜傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 23
+    marker_id: KR6r0054_T_023-mulu-19
+    span:
+    - body
+    - 6293
+    - 6293
+  label: 宋衡陽大聖寺守賢傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 23
+    marker_id: KR6r0054_T_023-mulu-20
+    span:
+    - body
+    - 6474
+    - 6474
+  label: 宋天台山般若寺師蘊傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 23
+    marker_id: KR6r0054_T_023-mulu-21
+    span:
+    - body
+    - 6823
+    - 6823
+  label: 宋杭州真身寶塔寺紹巖傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 23
+    marker_id: KR6r0054_T_023-mulu-22
+    span:
+    - body
+    - 7174
+    - 7174
+  label: 宋天台山文輦傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 23
+    marker_id: KR6r0054_T_023-mulu-23
+    span:
+    - body
+    - 7604
+    - 7604
+  label: 宋臨淮普照王寺懷德傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 24
+    marker_id: KR6r0054_T_024-juan-start
+    span:
+    - body
+    - 0
+    - 6198
+  label: 宋高僧傳卷第二十四
+  type: juan
+  level: 1
+- ref:
+    seq: 24
+    marker_id: KR6r0054_T_024-mulu-1
+    span:
+    - body
+    - 20
+    - 20
+  label: 8 讀誦篇
+  type: mulu
+  level: 1
+- ref:
+    seq: 24
+    marker_id: KR6r0054_T_024-mulu-2
+    span:
+    - body
+    - 20
+    - 20
+  label: 之一
+  type: mulu
+  level: 1
+- ref:
+    seq: 24
+    marker_id: KR6r0054_T_024-mulu-3
+    span:
+    - body
+    - 37
+    - 37
+  label: 隋行堅傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 24
+    marker_id: KR6r0054_T_024-mulu-4
+    span:
+    - body
+    - 479
+    - 479
+  label: 隋天台山法智傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 24
+    marker_id: KR6r0054_T_024-mulu-5
+    span:
+    - body
+    - 671
+    - 671
+  label: 唐京兆禪定寺慧悟傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 24
+    marker_id: KR6r0054_T_024-mulu-6
+    span:
+    - body
+    - 823
+    - 823
+  label: 唐京兆大慈恩寺明慧傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 24
+    marker_id: KR6r0054_T_024-mulu-7
+    span:
+    - body
+    - 1025
+    - 1025
+  label: 唐太原府崇福寺慧警傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 24
+    marker_id: KR6r0054_T_024-mulu-8
+    span:
+    - body
+    - 1202
+    - 1202
+  label: 唐太原府崇福寺崇政傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 24
+    marker_id: KR6r0054_T_024-mulu-9
+    span:
+    - body
+    - 1343
+    - 1343
+  label: 唐太原府崇福寺思睿傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 24
+    marker_id: KR6r0054_T_024-mulu-10
+    span:
+    - body
+    - 1577
+    - 1577
+  label: 唐上都青龍寺法朗傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 24
+    marker_id: KR6r0054_T_024-mulu-11
+    span:
+    - body
+    - 1773
+    - 1773
+  label: 唐河東僧衒傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 24
+    marker_id: KR6r0054_T_024-mulu-12
+    span:
+    - body
+    - 2135
+    - 2135
+  label: 唐荊州白馬寺玄奘傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 24
+    marker_id: KR6r0054_T_024-mulu-13
+    span:
+    - body
+    - 2358
+    - 2358
+  label: 唐成都府靈池縣蘭若洪正傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 24
+    marker_id: KR6r0054_T_024-mulu-14
+    span:
+    - body
+    - 2654
+    - 2654
+  label: 唐沙門志玄傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 24
+    marker_id: KR6r0054_T_024-mulu-15
+    span:
+    - body
+    - 3037
+    - 3037
+  label: 唐鳳翔府開元寺元皎傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 24
+    marker_id: KR6r0054_T_024-mulu-16
+    span:
+    - body
+    - 3292
+    - 3292
+  label: 唐京師千福寺楚金傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 24
+    marker_id: KR6r0054_T_024-mulu-17
+    span:
+    - body
+    - 3768
+    - 3768
+  label: 唐台州湧泉寺懷玉傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 24
+    marker_id: KR6r0054_T_024-mulu-18
+    span:
+    - body
+    - 4079
+    - 4079
+  label: 唐兗州泰嶽大行傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 24
+    marker_id: KR6r0054_T_024-mulu-19
+    span:
+    - body
+    - 4231
+    - 4231
+  label: 唐洛陽廣愛寺亡名傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 24
+    marker_id: KR6r0054_T_024-mulu-20
+    span:
+    - body
+    - 4603
+    - 4603
+  label: 唐成都府雄俊傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 24
+    marker_id: KR6r0054_T_024-mulu-21
+    span:
+    - body
+    - 4840
+    - 4840
+  label: 唐吉州龍興寺三刀法師傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 24
+    marker_id: KR6r0054_T_024-mulu-22
+    span:
+    - body
+    - 5143
+    - 5143
+  label: 唐湖州法華寺大光傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 24
+    marker_id: KR6r0054_T_024-mulu-23
+    span:
+    - body
+    - 5982
+    - 5982
+  label: 唐荊州天崇寺智燈傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 25
+    marker_id: KR6r0054_T_025-juan-start
+    span:
+    - body
+    - 0
+    - 7879
+  label: 宋高僧傳卷第二十五
+  type: juan
+  level: 1
+- ref:
+    seq: 25
+    marker_id: KR6r0054_T_025-mulu-1
+    span:
+    - body
+    - 20
+    - 20
+  label: 之二
+  type: mulu
+  level: 1
+- ref:
+    seq: 25
+    marker_id: KR6r0054_T_025-mulu-2
+    span:
+    - body
+    - 37
+    - 37
+  label: 唐并州石壁寺明度傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 25
+    marker_id: KR6r0054_T_025-mulu-3
+    span:
+    - body
+    - 212
+    - 212
+  label: 唐梓州慧義寺清虛傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 25
+    marker_id: KR6r0054_T_025-mulu-4
+    span:
+    - body
+    - 670
+    - 670
+  label: 唐睦州烏龍山淨土道場少康傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 25
+    marker_id: KR6r0054_T_025-mulu-5
+    span:
+    - body
+    - 1377
+    - 1377
+  label: 唐江州開元寺法正傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 25
+    marker_id: KR6r0054_T_025-mulu-6
+    span:
+    - body
+    - 1683
+    - 1683
+  label: 唐京兆大興善寺守素傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 25
+    marker_id: KR6r0054_T_025-mulu-7
+    span:
+    - body
+    - 2039
+    - 2039
+  label: 唐幽州華嚴和尚傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 25
+    marker_id: KR6r0054_T_025-mulu-8
+    span:
+    - body
+    - 2421
+    - 2421
+  label: 唐河中府柏梯山文照傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 25
+    marker_id: KR6r0054_T_025-mulu-9
+    span:
+    - body
+    - 2639
+    - 2639
+  label: 唐陝府法照傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 25
+    marker_id: KR6r0054_T_025-mulu-10
+    span:
+    - body
+    - 2770
+    - 2770
+  label: 唐蘄州廣濟縣清著禪院慧普傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 25
+    marker_id: KR6r0054_T_025-mulu-11
+    span:
+    - body
+    - 2982
+    - 2982
+  label: 唐今東京客僧傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 25
+    marker_id: KR6r0054_T_025-mulu-12
+    span:
+    - body
+    - 3158
+    - 3158
+  label: 唐上都大溫國寺靈幽傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 25
+    marker_id: KR6r0054_T_025-mulu-13
+    span:
+    - body
+    - 3385
+    - 3385
+  label: 唐荊州法性寺惟恭傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 25
+    marker_id: KR6r0054_T_025-mulu-14
+    span:
+    - body
+    - 3575
+    - 3575
+  label: 唐明州德潤寺遂端傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 25
+    marker_id: KR6r0054_T_025-mulu-15
+    span:
+    - body
+    - 3812
+    - 3812
+  label: 唐越州諸暨保壽院神智傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 25
+    marker_id: KR6r0054_T_025-mulu-16
+    span:
+    - body
+    - 4102
+    - 4102
+  label: 梁揚州禪智寺從審傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 25
+    marker_id: KR6r0054_T_025-mulu-17
+    span:
+    - body
+    - 4260
+    - 4260
+  label: 梁溫州大雲寺鴻楚傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 25
+    marker_id: KR6r0054_T_025-mulu-18
+    span:
+    - body
+    - 4718
+    - 4718
+  label: 後唐溫州小松山鴻莒傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 25
+    marker_id: KR6r0054_T_025-mulu-19
+    span:
+    - body
+    - 5081
+    - 5081
+  label: 後唐鳳翔府道賢傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 25
+    marker_id: KR6r0054_T_025-mulu-20
+    span:
+    - body
+    - 5520
+    - 5520
+  label: 漢江州廬山若虛傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 25
+    marker_id: KR6r0054_T_025-mulu-21
+    span:
+    - body
+    - 5720
+    - 5720
+  label: 周會稽郡大善寺行瑫傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 25
+    marker_id: KR6r0054_T_025-mulu-22
+    span:
+    - body
+    - 6114
+    - 6114
+  label: 宋東京開寶寺守真傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 26
+    marker_id: KR6r0054_T_026-juan-start
+    span:
+    - body
+    - 0
+    - 7600
+  label: 宋高僧傳卷第二十六
+  type: juan
+  level: 1
+- ref:
+    seq: 26
+    marker_id: KR6r0054_T_026-mulu-1
+    span:
+    - body
+    - 20
+    - 20
+  label: 9 興福篇
+  type: mulu
+  level: 1
+- ref:
+    seq: 26
+    marker_id: KR6r0054_T_026-mulu-2
+    span:
+    - body
+    - 20
+    - 20
+  label: 之一
+  type: mulu
+  level: 1
+- ref:
+    seq: 26
+    marker_id: KR6r0054_T_026-mulu-3
+    span:
+    - body
+    - 36
+    - 36
+  label: 周京師法成傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 26
+    marker_id: KR6r0054_T_026-mulu-4
+    span:
+    - body
+    - 251
+    - 251
+  label: 唐五臺山昭果寺業方傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 26
+    marker_id: KR6r0054_T_026-mulu-5
+    span:
+    - body
+    - 387
+    - 387
+  label: 唐上都青龍寺光儀傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 26
+    marker_id: KR6r0054_T_026-mulu-6
+    span:
+    - body
+    - 1359
+    - 1359
+  label: 唐鎮州大悲寺自覺傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 26
+    marker_id: KR6r0054_T_026-mulu-7
+    span:
+    - body
+    - 2068
+    - 2068
+  label: 唐今東京相國寺慧雲傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 26
+    marker_id: KR6r0054_T_026-mulu-8
+    span:
+    - body
+    - 3148
+    - 3148
+  label: 唐杭州華嚴寺玄覽傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 26
+    marker_id: KR6r0054_T_026-mulu-9
+    span:
+    - body
+    - 3798
+    - 3798
+  label: 唐東陽清泰寺玄朗傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 26
+    marker_id: KR6r0054_T_026-mulu-10
+    span:
+    - body
+    - 4657
+    - 4657
+  label: 唐湖州佛川寺慧明傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 26
+    marker_id: KR6r0054_T_026-mulu-11
+    span:
+    - body
+    - 5302
+    - 5302
+  label: 唐湖州大雲寺子瑀傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 26
+    marker_id: KR6r0054_T_026-mulu-12
+    span:
+    - body
+    - 5760
+    - 5760
+  label: 唐明州慈溪香山寺惟實傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 26
+    marker_id: KR6r0054_T_026-mulu-13
+    span:
+    - body
+    - 6044
+    - 6044
+  label: 唐朔方靈武龍興寺增忍傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 26
+    marker_id: KR6r0054_T_026-mulu-14
+    span:
+    - body
+    - 6527
+    - 6527
+  label: 唐京兆荷恩寺文瓚傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 26
+    marker_id: KR6r0054_T_026-mulu-15
+    span:
+    - body
+    - 6687
+    - 6687
+  label: 唐太原府崇福寺懷玉傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 26
+    marker_id: KR6r0054_T_026-mulu-16
+    span:
+    - body
+    - 6826
+    - 6826
+  label: 唐晉州大梵寺代病師傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 27
+    marker_id: KR6r0054_T_027-juan-start
+    span:
+    - body
+    - 0
+    - 7035
+  label: 宋高僧傳卷第二十七
+  type: juan
+  level: 1
+- ref:
+    seq: 27
+    marker_id: KR6r0054_T_027-mulu-1
+    span:
+    - body
+    - 20
+    - 20
+  label: 之二
+  type: mulu
+  level: 1
+- ref:
+    seq: 27
+    marker_id: KR6r0054_T_027-mulu-2
+    span:
+    - body
+    - 37
+    - 37
+  label: 唐京師光宅寺僧竭傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 27
+    marker_id: KR6r0054_T_027-mulu-3
+    span:
+    - body
+    - 244
+    - 244
+  label: 唐成都福感寺定光傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 27
+    marker_id: KR6r0054_T_027-mulu-4
+    span:
+    - body
+    - 641
+    - 641
+  label: 唐吳郡嘉禾貞幹傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 27
+    marker_id: KR6r0054_T_027-mulu-5
+    span:
+    - body
+    - 868
+    - 868
+  label: 唐蘇州支硎山道遵傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 27
+    marker_id: KR6r0054_T_027-mulu-6
+    span:
+    - body
+    - 1295
+    - 1295
+  label: 唐京兆大興善寺含光傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 27
+    marker_id: KR6r0054_T_027-mulu-7
+    span:
+    - body
+    - 2039
+    - 2039
+  label: 唐剡沃洲山禪院寂然傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 27
+    marker_id: KR6r0054_T_027-mulu-8
+    span:
+    - body
+    - 2295
+    - 2295
+  label: 唐天台山福田寺普岸傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 27
+    marker_id: KR6r0054_T_027-mulu-9
+    span:
+    - body
+    - 2993
+    - 2993
+  label: 唐京師奉慈寺惟則傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 27
+    marker_id: KR6r0054_T_027-mulu-10
+    span:
+    - body
+    - 3211
+    - 3211
+  label: 唐長安禪定寺明準傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 27
+    marker_id: KR6r0054_T_027-mulu-11
+    span:
+    - body
+    - 3422
+    - 3422
+  label: 唐洪州寶曆寺幽玄傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 27
+    marker_id: KR6r0054_T_027-mulu-12
+    span:
+    - body
+    - 3668
+    - 3668
+  label: 唐五臺山智頵傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 27
+    marker_id: KR6r0054_T_027-mulu-13
+    span:
+    - body
+    - 4179
+    - 4179
+  label: 唐會稽呂后山文質傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 27
+    marker_id: KR6r0054_T_027-mulu-14
+    span:
+    - body
+    - 4478
+    - 4478
+  label: 唐明州國寧寺宗亮傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 27
+    marker_id: KR6r0054_T_027-mulu-15
+    span:
+    - body
+    - 4794
+    - 4794
+  label: 唐越州開元寺曇休傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 27
+    marker_id: KR6r0054_T_027-mulu-16
+    span:
+    - body
+    - 4997
+    - 4997
+  label: 唐雅州開元寺智廣傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 27
+    marker_id: KR6r0054_T_027-mulu-17
+    span:
+    - body
+    - 5473
+    - 5473
+  label: 唐鄜州寶臺寺法藏傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 27
+    marker_id: KR6r0054_T_027-mulu-18
+    span:
+    - body
+    - 5639
+    - 5639
+  label: 唐五臺山海雲傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 27
+    marker_id: KR6r0054_T_027-mulu-19
+    span:
+    - body
+    - 5904
+    - 5904
+  label: 唐五臺山佛光寺法興傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 27
+    marker_id: KR6r0054_T_027-mulu-20
+    span:
+    - body
+    - 6097
+    - 6097
+  label: 唐五臺山行嚴傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 27
+    marker_id: KR6r0054_T_027-mulu-21
+    span:
+    - body
+    - 6300
+    - 6300
+  label: 唐五臺山佛光寺願誠傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 27
+    marker_id: KR6r0054_T_027-mulu-22
+    span:
+    - body
+    - 6630
+    - 6630
+  label: 後唐五臺山王子寺誠慧傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 28
+    marker_id: KR6r0054_T_028-juan-start
+    span:
+    - body
+    - 0
+    - 6719
+  label: 宋高僧傳卷第二十八
+  type: juan
+  level: 1
+- ref:
+    seq: 28
+    marker_id: KR6r0054_T_028-mulu-1
+    span:
+    - body
+    - 20
+    - 20
+  label: 之三
+  type: mulu
+  level: 1
+- ref:
+    seq: 28
+    marker_id: KR6r0054_T_028-mulu-2
+    span:
+    - body
+    - 36
+    - 36
+  label: 後唐洛陽中灘浴院智暉傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 28
+    marker_id: KR6r0054_T_028-mulu-3
+    span:
+    - body
+    - 575
+    - 575
+  label: 晉五臺山真容院光嗣傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 28
+    marker_id: KR6r0054_T_028-mulu-4
+    span:
+    - body
+    - 848
+    - 848
+  label: 晉東京相國寺遵誨傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 28
+    marker_id: KR6r0054_T_028-mulu-5
+    span:
+    - body
+    - 1476
+    - 1476
+  label: 晉曹州扈通院智朗傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 28
+    marker_id: KR6r0054_T_028-mulu-6
+    span:
+    - body
+    - 1819
+    - 1819
+  label: 漢東京天壽禪院師會傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 28
+    marker_id: KR6r0054_T_028-mulu-7
+    span:
+    - body
+    - 2266
+    - 2266
+  label: 周宋州廣壽院智江傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 28
+    marker_id: KR6r0054_T_028-mulu-8
+    span:
+    - body
+    - 2673
+    - 2673
+  label: 周五臺山真容院光嶼傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 28
+    marker_id: KR6r0054_T_028-mulu-9
+    span:
+    - body
+    - 3119
+    - 3119
+  label: 宋東京觀音禪院巖俊傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 28
+    marker_id: KR6r0054_T_028-mulu-10
+    span:
+    - body
+    - 3654
+    - 3654
+  label: 宋西京寶壇院從彥傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 28
+    marker_id: KR6r0054_T_028-mulu-11
+    span:
+    - body
+    - 3866
+    - 3866
+  label: 宋東京普淨院常覺傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 28
+    marker_id: KR6r0054_T_028-mulu-12
+    span:
+    - body
+    - 4473
+    - 4473
+  label: 宋杭州報恩寺永安傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 28
+    marker_id: KR6r0054_T_028-mulu-13
+    span:
+    - body
+    - 4761
+    - 4761
+  label: 宋錢塘永明寺延壽傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 28
+    marker_id: KR6r0054_T_028-mulu-14
+    span:
+    - body
+    - 5015
+    - 5015
+  label: 宋西京天宮寺義莊傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 28
+    marker_id: KR6r0054_T_028-mulu-15
+    span:
+    - body
+    - 5190
+    - 5190
+  label: 宋西京廣愛寺普勝傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 28
+    marker_id: KR6r0054_T_028-mulu-16
+    span:
+    - body
+    - 5485
+    - 5485
+  label: 宋東京開寶寺師律傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 29
+    marker_id: KR6r0054_T_029-juan-start
+    span:
+    - body
+    - 0
+    - 7895
+  label: 宋高僧傳卷第二十九
+  type: juan
+  level: 1
+- ref:
+    seq: 29
+    marker_id: KR6r0054_T_029-mulu-1
+    span:
+    - body
+    - 20
+    - 20
+  label: 10 雜科聲德篇
+  type: mulu
+  level: 1
+- ref:
+    seq: 29
+    marker_id: KR6r0054_T_029-mulu-2
+    span:
+    - body
+    - 20
+    - 20
+  label: 之一
+  type: mulu
+  level: 1
+- ref:
+    seq: 29
+    marker_id: KR6r0054_T_029-mulu-3
+    span:
+    - body
+    - 39
+    - 39
+  label: 南宋錢塘靈隱寺智一傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 29
+    marker_id: KR6r0054_T_029-mulu-4
+    span:
+    - body
+    - 243
+    - 243
+  label: 元魏洛陽慧凝傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 29
+    marker_id: KR6r0054_T_029-mulu-5
+    span:
+    - body
+    - 817
+    - 817
+  label: 唐成都府法聚寺員相傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 29
+    marker_id: KR6r0054_T_029-mulu-6
+    span:
+    - body
+    - 958
+    - 958
+  label: 唐越州妙喜寺僧達傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 29
+    marker_id: KR6r0054_T_029-mulu-7
+    span:
+    - body
+    - 1065
+    - 1065
+  label: 唐京兆神鼎傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 29
+    marker_id: KR6r0054_T_029-mulu-8
+    span:
+    - body
+    - 1481
+    - 1481
+  label: 唐京兆泓師傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 29
+    marker_id: KR6r0054_T_029-mulu-9
+    span:
+    - body
+    - 1920
+    - 1920
+  label: 唐洛陽罔極寺慧日傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 29
+    marker_id: KR6r0054_T_029-mulu-10
+    span:
+    - body
+    - 2637
+    - 2637
+  label: 唐越州大禹寺神逈傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 29
+    marker_id: KR6r0054_T_029-mulu-11
+    span:
+    - body
+    - 2737
+    - 2737
+  label: 唐京兆鎮國寺純陀傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 29
+    marker_id: KR6r0054_T_029-mulu-12
+    span:
+    - body
+    - 2932
+    - 2932
+  label: 唐天台山國清寺道邃傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 29
+    marker_id: KR6r0054_T_029-mulu-13
+    span:
+    - body
+    - 3241
+    - 3241
+  label: 唐懷安郡西隱山進平傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 29
+    marker_id: KR6r0054_T_029-mulu-14
+    span:
+    - body
+    - 3355
+    - 3355
+  label: 唐寧州南山二聖院道隱傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 29
+    marker_id: KR6r0054_T_029-mulu-15
+    span:
+    - body
+    - 3559
+    - 3559
+  label: 唐溫州陶山道晤傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 29
+    marker_id: KR6r0054_T_029-mulu-16
+    span:
+    - body
+    - 3754
+    - 3754
+  label: 唐京兆歡喜傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 29
+    marker_id: KR6r0054_T_029-mulu-17
+    span:
+    - body
+    - 4006
+    - 4006
+  label: 唐湖州杼山皎然傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 29
+    marker_id: KR6r0054_T_029-mulu-18
+    span:
+    - body
+    - 5041
+    - 5041
+  label: 唐安陸定安山懷空傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 29
+    marker_id: KR6r0054_T_029-mulu-19
+    span:
+    - body
+    - 5419
+    - 5419
+  label: 唐澧州慧演傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 29
+    marker_id: KR6r0054_T_029-mulu-20
+    span:
+    - body
+    - 5537
+    - 5537
+  label: 唐荊州國昌寺行覺傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 29
+    marker_id: KR6r0054_T_029-mulu-21
+    span:
+    - body
+    - 5762
+    - 5762
+  label: 唐鄂州開元寺玄晏傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 29
+    marker_id: KR6r0054_T_029-mulu-22
+    span:
+    - body
+    - 6143
+    - 6143
+  label: 唐南嶽澄心傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 29
+    marker_id: KR6r0054_T_029-mulu-23
+    span:
+    - body
+    - 6311
+    - 6311
+  label: 唐杭州天竺寺道齊傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 29
+    marker_id: KR6r0054_T_029-mulu-24
+    span:
+    - body
+    - 6701
+    - 6701
+  label: 唐金陵莊嚴寺慧涉傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 29
+    marker_id: KR6r0054_T_029-mulu-25
+    span:
+    - body
+    - 6903
+    - 6903
+  label: 唐京兆千福寺雲邃傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 29
+    marker_id: KR6r0054_T_029-mulu-26
+    span:
+    - body
+    - 7110
+    - 7110
+  label: 唐京師保壽寺法真傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 29
+    marker_id: KR6r0054_T_029-mulu-27
+    span:
+    - body
+    - 7334
+    - 7334
+  label: 唐呂后山道場寧賁傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 29
+    marker_id: KR6r0054_T_029-mulu-28
+    span:
+    - body
+    - 7739
+    - 7739
+  label: 唐閬州長樂寺法融傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 30
+    marker_id: KR6r0054_T_030-juan-start
+    span:
+    - body
+    - 0
+    - 7016
+  label: 宋高僧傳卷第三十
+  type: juan
+  level: 1
+- ref:
+    seq: 30
+    marker_id: KR6r0054_T_030-mulu-1
+    span:
+    - body
+    - 20
+    - 20
+  label: 之二
+  type: mulu
+  level: 1
+- ref:
+    seq: 30
+    marker_id: KR6r0054_T_030-mulu-2
+    span:
+    - body
+    - 38
+    - 38
+  label: 唐上都大安國寺好直傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 30
+    marker_id: KR6r0054_T_030-mulu-3
+    span:
+    - body
+    - 366
+    - 366
+  label: 唐天台山禪林寺廣脩傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 30
+    marker_id: KR6r0054_T_030-mulu-4
+    span:
+    - body
+    - 684
+    - 684
+  label: 唐高麗國元表傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 30
+    marker_id: KR6r0054_T_030-mulu-5
+    span:
+    - body
+    - 1094
+    - 1094
+  label: 唐鎮州龍興寺頭陀傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 30
+    marker_id: KR6r0054_T_030-mulu-6
+    span:
+    - body
+    - 1260
+    - 1260
+  label: 唐南嶽山全玼傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 30
+    marker_id: KR6r0054_T_030-mulu-7
+    span:
+    - body
+    - 1407
+    - 1407
+  label: 唐越州明心院慧沐傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 30
+    marker_id: KR6r0054_T_030-mulu-8
+    span:
+    - body
+    - 1586
+    - 1586
+  label: 唐幽州南瓦窰亡名傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 30
+    marker_id: KR6r0054_T_030-mulu-9
+    span:
+    - body
+    - 1944
+    - 1944
+  label: 唐洪州開元寺棲隱傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 30
+    marker_id: KR6r0054_T_030-mulu-10
+    span:
+    - body
+    - 2358
+    - 2358
+  label: 唐河東懸甕寺金和尚傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 30
+    marker_id: KR6r0054_T_030-mulu-11
+    span:
+    - body
+    - 2451
+    - 2451
+  label: 梁四明山無作傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 30
+    marker_id: KR6r0054_T_030-mulu-12
+    span:
+    - body
+    - 2969
+    - 2969
+  label: 梁成都府東禪院貫休傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 30
+    marker_id: KR6r0054_T_030-mulu-13
+    span:
+    - body
+    - 3569
+    - 3569
+  label: 梁廬山雙溪院國道者傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 30
+    marker_id: KR6r0054_T_030-mulu-14
+    span:
+    - body
+    - 3736
+    - 3736
+  label: 梁泉州智宣傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 30
+    marker_id: KR6r0054_T_030-mulu-15
+    span:
+    - body
+    - 3872
+    - 3872
+  label: 梁江陵府龍興寺齊己傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 30
+    marker_id: KR6r0054_T_030-mulu-16
+    span:
+    - body
+    - 4208
+    - 4208
+  label: 後唐靈州廣福寺無迹傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 30
+    marker_id: KR6r0054_T_030-mulu-17
+    span:
+    - body
+    - 4601
+    - 4601
+  label: 後唐明州國寧寺𧦬光傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 30
+    marker_id: KR6r0054_T_030-mulu-18
+    span:
+    - body
+    - 4912
+    - 4912
+  label: 晉宣州自新傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 30
+    marker_id: KR6r0054_T_030-mulu-19
+    span:
+    - body
+    - 5340
+    - 5340
+  label: 漢杭州耳相院行脩傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 30
+    marker_id: KR6r0054_T_030-mulu-20
+    span:
+    - body
+    - 5599
+    - 5599
+  label: 宋宜陽柏閣小宗淵傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 30
+    marker_id: KR6r0054_T_030-mulu-21
+    span:
+    - body
+    - 6771
+    - 6771
+  label: 後序
+  type: mulu
+  level: 1
+hash: sha256:dab8739e309f339f2a3e23fb427a838b6d5c7cb210ad5e606447baf2e40eeb8b
