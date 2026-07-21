@@ -39,7 +39,7 @@ editions:
 - short: T
 assets:
   parts:
-  - {seq: 0, filename: KR6r0054_000.yaml, hash: 'sha256:a0c653f6eafc8cfefd96bf4ca825a432dcfdf8afa9bd9305a51d9f6d1d2cdead'}
+  - {seq: 0, filename: KR6r0054_000.yaml, hash: 'sha256:b67eed7010f0373a7b2f49a8ba2d08812b18276c153672f27a57a7932ed27ad2'}
   - {seq: 1, filename: KR6r0054_001.yaml, hash: 'sha256:f187431220e22eadb2c928b5819a5488683bce54880dd475faa3b4e4fdf82630'}
   - {seq: 2, filename: KR6r0054_002.yaml, hash: 'sha256:157a7a59ed1847fd1532ba94c836092ebc59e8c2a8ec93908bcc6a6dcb541b8e'}
   - {seq: 3, filename: KR6r0054_003.yaml, hash: 'sha256:b7522fe7da470f86bed9467799ad990af36cd0ad95935d99581fbaa0e345c466'}
@@ -71,7 +71,7 @@ assets:
   - {seq: 29, filename: KR6r0054_029.yaml, hash: 'sha256:b12669a25d1634303293477204429d2a3e108ba5125593da04067bb213a81ace'}
   - {seq: 30, filename: KR6r0054_030.yaml, hash: 'sha256:5af429e39394957f69f52b03ceb570f0e2d3c1373ff8ebdc24c434f2cac4a3f6'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6r0054_000.markers.yaml, hash: 'sha256:02d29ab9d141a2f582129a65b62662075421d2bd2438645ff034e1e6328bad1a'}
+  - {seq: 0, role: markers, filename: assets/KR6r0054_000.markers.yaml, hash: 'sha256:c4d4dea61bb871c6a4146e00b2fc8a7898a28d57566ac725eff8fe62e850e425'}
   - {seq: 1, role: markers, filename: assets/KR6r0054_001.markers.yaml, hash: 'sha256:dee1a76b189ba671cbafc932f7fd6342aa592a068efb12ddadd4805a9e07b214'}
   - {seq: 2, role: markers, filename: assets/KR6r0054_002.markers.yaml, hash: 'sha256:77229e5f4c718dae4bf12ab958badb7021752d4429d8574b8239304fceb9386b'}
   - {seq: 3, role: markers, filename: assets/KR6r0054_003.markers.yaml, hash: 'sha256:ccce85afd1b0246a98577d6d0a733462edc8c4d62d23b5e887602b9fef7e1441'}
@@ -107,7 +107,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6r0054_T_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: 進高僧傳表
@@ -117,7 +117,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6r0054_T_000-mulu-2
     span:
-    - front
+    - body
     - 535
     - 535
   label: 批答
@@ -127,7 +127,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6r0054_T_000-mulu-3
     span:
-    - front
+    - body
     - 673
     - 673
   label: 宋高僧傳序
@@ -6123,7 +6123,7 @@ table_of_contents:
   label: 後序
   type: mulu
   level: 1
-hash: sha256:c9352815d61df0f89a10c582a4b135746dfba35c584ddcc1f64dbd29285c7bbb
+hash: sha256:b8d9dabc4ef1fd305cb65219ee6a8b0c88424c1780a74f1919a9c1858338eef3
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
